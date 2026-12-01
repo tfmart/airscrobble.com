@@ -472,13 +472,70 @@ h1, h2, h3 {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
 }
 
-/* Hero variant: the App Store screenshots' red */
-.hero--red { margin-top: 0; padding-top: clamp(56px, 8vw, 96px); color: #fff; }
-.hero--red::before { background: linear-gradient(180deg, #c1281b 0%, #ee6f64 100%); }
-.hero--red::after { display: none; }
-.hero--red p { color: rgba(255, 255, 255, 0.82); }
-.hero--red .appstore { background: #fff; color: var(--ink); box-shadow: 0 10px 24px -10px rgba(80, 10, 4, 0.45); }
-.hero--red .appstore:hover { background: #fff5f3; }
-.hero--red .object figcaption { color: rgba(255, 255, 255, 0.75); }
-.hero--red .stage__ipad, .hero--red .stage__iphone { filter: drop-shadow(0 40px 50px rgba(80, 10, 4, 0.35)) drop-shadow(0 10px 16px rgba(80, 10, 4, 0.18)); }
-.hero--red + .story { padding-top: clamp(80px, 10vw, 120px); }
+/* ===== Red theme: the App Store screenshots' gradient across the whole site =====
+   Turned on with ?theme=red (kept while browsing). For comparison with the white site. */
+
+.theme-red {
+  --ink: #ffffff;
+  --ink-2: rgba(255, 255, 255, 0.82);
+  --ink-3: rgba(255, 255, 255, 0.62);
+  --paper-2: rgba(255, 255, 255, 0.14);
+  --line: rgba(255, 255, 255, 0.2);
+  background: #ee6f64;
+}
+
+.theme-red body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #c1281b 0%, #ee6f64 100%);
+}
+
+.theme-red ::selection { background: rgba(255, 255, 255, 0.3); }
+
+.theme-red .nav { background: rgba(193, 40, 27, 0.55); }
+.theme-red .nav.is-scrolled { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.16); }
+.theme-red .nav__cta,
+.theme-red .appstore,
+.theme-red .button,
+.theme-red .skip { background: #fff; color: #c1281b; box-shadow: 0 10px 24px -10px rgba(80, 10, 4, 0.45); }
+.theme-red .appstore:hover,
+.theme-red .button:hover { background: #fff3f1; }
+.theme-red .prose .button { color: #c1281b; }
+
+.theme-red .hero::before,
+.theme-red .hero::after { display: none; }
+.theme-red .stage__ipad,
+.theme-red .stage__iphone { filter: drop-shadow(0 40px 50px rgba(80, 10, 4, 0.35)) drop-shadow(0 10px 16px rgba(80, 10, 4, 0.18)); }
+
+.theme-red .paddle:hover { background: rgba(255, 255, 255, 0.24); }
+
+/* Story cards keep their colours; pink and orange would melt into the red */
+.theme-red .scene { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 24px 40px -24px rgba(80, 10, 4, 0.5); }
+.theme-red .scene--orange { background: #ffb23f; }
+.theme-red .scene--pink { background: #ffffff; color: #141210; }
+.theme-red .scene--pink .art { background: #ffe9e6; box-shadow: none; }
+.theme-red .scene--pink .art__tag { color: rgba(20, 18, 16, 0.5); }
+.theme-red .scene--orange .art__tag,
+.theme-red .scene--yellow .art__tag,
+.theme-red .scene--sky .art__tag { color: rgba(20, 18, 16, 0.55); }
+.theme-red .scene--orange,
+.theme-red .scene--yellow,
+.theme-red .scene--sky { color: #141210; }
+
+.theme-red .prose { color: rgba(255, 255, 255, 0.88); }
+.theme-red .prose a { text-decoration-color: rgba(255, 255, 255, 0.5); }
+.theme-red .prose a:hover { text-decoration-color: #fff; }
+.theme-red .prose li::marker { color: #fff; }
+.theme-red .back { color: #fff; }
+.theme-red .faq summary::after {
+  background:
+    linear-gradient(#fff, #fff) center / 10px 2px no-repeat,
+    linear-gradient(#fff, #fff) center / 2px 10px no-repeat,
+    rgba(255, 255, 255, 0.16);
+}
+.theme-red .post .art,
+.theme-red .kit .art { background: rgba(255, 255, 255, 0.14); }
+.theme-red .post-row .art { background: #ffd23f; }
+.theme-red .prose p[align="center"] img { box-shadow: 0 24px 40px -24px rgba(80, 10, 4, 0.5); }
+.theme-red .footer { border-top-color: rgba(255, 255, 255, 0.18); }
+.theme-red .nav { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.theme-red .nav.is-scrolled { background: rgba(193, 40, 27, 0.72); -webkit-backdrop-filter: saturate(1.4) blur(20px); backdrop-filter: saturate(1.4) blur(20px); }

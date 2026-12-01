@@ -19,6 +19,10 @@
 
   <link rel="icon" type="image/png" href="{{ '/assets/site/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/site/apple-touch-icon.png' | relative_url }}">
+  <script>
+    // Comparison theme: ?theme=red turns the whole site red.
+    if (new URLSearchParams(location.search).get("theme") === "red") document.documentElement.classList.add("theme-red");
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap">
