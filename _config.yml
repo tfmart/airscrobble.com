@@ -1,138 +1,37 @@
-#page title
-page_title                                : AirScrobble - Match and Scrobble # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+# Site
+title: AirScrobble
+page_title: AirScrobble — Hear a song. Scrobble it.
+description: AirScrobble identifies the music playing around you with Shazam and scrobbles it to your Last.fm profile. Free on iPhone and iPad.
+url: https://airscrobble.com
 
-# App Info
-ios_app_id                                : 1618366994                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
-ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+# App
+ios_app_id: 1618366994
+appstore_link: https://apps.apple.com/us/app/airscrobble/id1618366994
+enable_smart_app_banner: true
+presskit_download_link: /presskit/
 
-appstore_link                             : https://apps.apple.com/us/app/airscrobble/id1618366994 # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
-playstore_link                            :                                           # Enter Google Play Store URL.
-presskit_download_link                    : # add press kit link here                 # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file). 
-                                                                                      # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
+# About
+your_name: Tomás Martins
+your_city: Campinas, Brazil
+email_address: support@airscrobble.com
+twitter_username: tommycadle
+github_username: tfmart
 
-app_icon                                  : assets/appIcon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  : AirScrobble                                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Discover, match and scrobble the music playing around you with AirScrobble for iOS and iPadOS.
-
-enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
-
-
-
-# Information About Yourself
-your_name                                 : Tomás Martins                              
-your_link                                 : # https://emilbaehr.com                     
-your_city                                 : Campinas, Brazil
-email_address                             : support@airscrobble.com
-facebook_username                         :                                           
-instagram_username                        : # tommycadle
-twitter_username                          : tommycadle
-github_username                           : tfmart
-youtube_username                          :
-
-
-
-# Feature List                            Edit, add or remove features to be presented.
-features                                  :
-
-  - title                                 : Discover what's playing around you
-    description                           : Whether you're at a coffee shop and a song catches your interest, or you're listening to music on your record player, easily identify any song playing in your surroundings.
-    fontawesome_icon_name                 : computer-speaker
-    
-  - title                                 : Scrobble to your Last.fm profile
-    description                           : Quickly log all your discoveries to your Last.fm profile
-    fontawesome_icon_name                 : infinity
-
-  - title                                 : Name what's playing in-device
-    description                           : Match and scrobble songs from your device's speakers, including those from videos, voice recordings, and social media feeds. (Not compatible with earbuds or headphones like AirPods.)
-    fontawesome_icon_name                 : mobile
-
-  - title                                 : Apple Music Integration
-    description                           : View and add your new discoveries to your Apple Music library.
-    fontawesome_icon_name                 : music
-  
-  - title                                 : # Feature List
-    description                           : # Add features (like this one) to your site via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : # star
-
-  - title                                 : # Smart App Banner
-    description                           : # Display a smart app banner on iOS devices.
-    fontawesome_icon_name                 : # arrow-alt-circle-down
-
-  - title                                 : # Social Links
-    description                           : # Easily add social media accounts and contact info in the footer via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : # link
-
-  - title                                 : # FontAwesome Support
-    description                           : # Pick custom Font Awesome icons for the feature list via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : # info-circle
-
-  - title                                 : # New Feature Title
-    description                           : # New Feature Description
-    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
-
-
-
-# Theme Settings
-topbar_color                              : "#000000"
-topbar_transparency                       : 0.1
-topbar_title_color                        : "#ffffff"
-
-cover_image                               : assets/headerimage.png                    # Replace with alternative image path or image URL.
-cover_overlay_color                       : "#363b3d"
-cover_overlay_transparency                : 0.8
-
-device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
-
-body_background_color                     : "#ffffff"
-
-link_color                                : "#1d63ea"
-
-app_title_color                           : "#ffffff"
-app_price_color                           : "#ffffff"
-app_description_color                     : "#ffffff"
-
-feature_title_color                       : "#000000"
-feature_text_color                        : "#666666"
-
-feature_icons_foreground_color            : "#1d63ea"
-feature_icons_background_color            : "#e6e6e6"
-
-social_icons_foreground_color             : "#666666"
-social_icons_background_color             : "#e6e6e6"
-
-footer_text_color                         : "#666666"
-
-
-
-
-
-
-
-
-
-
-
-
-
-####################################################
-### Jekyll Configuration. No need to touch this. ###
-####################################################
-
-# Set the Sass partials directory, as we're using @imports
-sass:
-  style: :compressed # You might prefer to minify using :compressed
-
-# Exclude these files from your production _site
+# Jekyll
 exclude:
   - LICENSE
   - README.md
   - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 
 collections:
   pages:
     output: true
     permalink: /:path/
 
-# Markdown rendering
 markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false

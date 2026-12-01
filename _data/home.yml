@@ -1,0 +1,60 @@
+# Content for the home page. Edit text here; no HTML needed.
+
+steps:
+  - title: Listen
+    text: Tap the mic, or let Continuous Listening run in the background while the music plays.
+  - title: Match
+    text: Shazam names the song in seconds, complete with artwork, album and artist.
+  - title: Scrobble
+    text: Send it to your Last.fm profile with one tap, or let Auto Scrobble do it for you.
+
+highlights:
+  - title: Let the music play
+    kicker: Continuous Listening
+    text: AirScrobble keeps listening and scrobbles every song it hears, even what's playing on your iPhone through AirPods. Start it from Control Center, Shortcuts or the Dynamic Island.
+    image: assets/site/auto-match-is-back.webp
+    alt: AirScrobble listening for music in the Dynamic Island, with Control Center toggles
+    size: wide
+  - title: Say it. Scrobble it.
+    kicker: Siri
+    text: Watching a music video or reading a track a friend sent you? Say “Add this song to AirScrobble” and confirm, without opening the app.
+    image: assets/site/siri-ai.webp
+    alt: Siri asking to scrobble a song from a video to Last.fm
+    badge: iOS 27
+  - title: Whole albums, one tap
+    kicker: Album Scrobbling
+    text: Match one song and add the rest of the record. Pick the tracks, adjust timestamps, and anything already scrobbled is skipped.
+    image: assets/site/album-scrobble.webp
+    alt: Reviewing an album's tracks before scrobbling them
+    badge: AirScrobble+
+  - title: Point at a record
+    kicker: Visual Intelligence
+    text: Aim your camera at an album cover, tap Search and pick AirScrobble to review and scrobble its tracks. Barcodes work too.
+    image: assets/site/visual-album-scrobble.webp
+    alt: Visual Intelligence recognising a vinyl cover and showing album results in AirScrobble
+    badge: AirScrobble+
+  - title: Unfolds beautifully
+    kicker: iPhone Duo
+    text: See your history next to the current song when unfolded. The layout adapts as you fold and rotate.
+    image: assets/site/iphone-duo.webp
+    alt: AirScrobble on an unfolded iPhone Duo
+
+extras:
+  - title: History in iCloud
+    text: Every match is saved and synced across your devices, so you can scrobble it later.
+    icon: history
+  - title: Apple Music
+    text: Open discoveries in Music or add them to a playlist automatically.
+    icon: music
+  - title: Auto Scrobble
+    text: Set a timer so only songs you really listened to reach Last.fm.
+    icon: timer
+  - title: Love tracks
+    text: Heart a song and it's added to your Loved Tracks on Last.fm.
+    icon: heart
+  - title: Clean metadata
+    text: Block lists and tag filters keep “Remastered 2011” out of your library.
+    icon: filter
+  - title: Live Activities & widgets
+    text: Follow listening from the Lock Screen, Dynamic Island, Apple Watch and Control Center.
+    icon: widget

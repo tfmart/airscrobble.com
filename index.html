@@ -1,3 +1,104 @@
 ---
 layout: default
 ---
+{% assign home = site.data.home %}
+
+<section class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="container hero__copy">
+    <a class="pill" href="{{ '/changelog/' | relative_url }}">
+      <span class="pill__tag">New in 1.15</span>
+      <span>Scrobble with Siri, whole albums &amp; iPhone Duo</span>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
+    </a>
+    <h1 class="hero__title">Hear a song.<br><span>Scrobble it.</span></h1>
+    <p class="hero__lede">AirScrobble names the music playing around you with Shazam and logs it straight to your Last.fm profile. From the café speakers, your record player, or a video on your iPhone.</p>
+    <div class="hero__actions">
+      {% include appstore-button.html size="lg" %}
+      <p class="hero__meta">Free on iPhone and iPad<br>with optional AirScrobble+</p>
+    </div>
+  </div>
+  <div class="hero__device">
+    <picture>
+      <source srcset="{{ '/assets/site/duo-hero.webp' | relative_url }}" type="image/webp">
+      <img src="{{ '/assets/site/duo-hero.png' | relative_url }}" width="1600" height="900" alt="AirScrobble on an unfolded iPhone Duo, continuously listening for music next to the song it just matched" fetchpriority="high">
+    </picture>
+  </div>
+</section>
+
+<section class="steps container" aria-labelledby="steps-title">
+  <h2 id="steps-title" class="visually-hidden">How it works</h2>
+  <ol>
+    {% for step in home.steps %}
+    <li class="step reveal">
+      <span class="step__num">0{{ forloop.index }}</span>
+      <h3>{{ step.title }}</h3>
+      <p>{{ step.text }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section container" aria-labelledby="features-title">
+  <header class="section__header reveal">
+    <p class="eyebrow">Features</p>
+    <h2 id="features-title">Your listening, beyond the headphones.</h2>
+    <p>Last.fm only knows what you stream. AirScrobble fills in everything else: the radio on a road trip, a DJ set, the album spinning on your turntable.</p>
+  </header>
+
+  <div class="bento">
+    {% for item in home.highlights %}
+    <article class="card reveal{% if item.size == 'wide' %} card--wide{% endif %}">
+      <div class="card__media">
+        <img src="{{ item.image | relative_url }}" alt="{{ item.alt }}" width="1100" height="1100" loading="lazy">
+      </div>
+      <div class="card__body">
+        <p class="card__kicker">{{ item.kicker }}{% if item.badge %} <span class="badge">{{ item.badge }}</span>{% endif %}</p>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section container" aria-labelledby="extras-title">
+  <header class="section__header section__header--compact reveal">
+    <h2 id="extras-title">And all the details you'd hope for.</h2>
+  </header>
+  <ul class="extras">
+    {% for extra in home.extras %}
+    <li class="extra reveal">
+      <span class="extra__icon">{% include icon.html name=extra.icon %}</span>
+      <h3>{{ extra.title }}</h3>
+      <p>{{ extra.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section container">
+  <div class="note reveal">
+    <div class="note__copy">
+      <p class="eyebrow">Made by one person</p>
+      <h2>An indie app, built with care.</h2>
+      <p>AirScrobble is designed and developed by {{ site.your_name }} in {{ site.your_city }}. It's free to use, and AirScrobble+ unlocks extras like Album Scrobbling and Visual Intelligence while keeping the app going.</p>
+      <p>Have an idea or need a hand? Write to <a href="mailto:{{ site.email_address }}">{{ site.email_address }}</a>. Every message gets read.</p>
+    </div>
+    <div class="note__stat">
+      <a href="{{ '/changelog/' | relative_url }}" class="note__link">
+        <span class="note__big">1.15</span>
+        <span>Read what's new in the latest update →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta__glow" aria-hidden="true"></div>
+  <div class="container cta__inner reveal">
+    <img class="cta__icon" src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="" width="112" height="112" loading="lazy">
+    <h2>Start scrobbling<br>the world around you.</h2>
+    {% include appstore-button.html size="lg" %}
+  </div>
+</section>

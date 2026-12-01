@@ -1,0 +1,15 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" data-nav>
+  <div class="nav__inner">
+    <a class="nav__brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="" width="32" height="32">
+      <span>AirScrobble</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>What's New</a>
+      <a href="{{ '/presskit/' | relative_url }}"{% if page.url == '/presskit/' %} aria-current="page"{% endif %}>Press Kit</a>
+      <a href="mailto:{{ site.email_address }}">Support</a>
+    </nav>
+    <a class="nav__cta" href="{{ site.appstore_link }}">Get the app</a>
+  </div>
+</header>
