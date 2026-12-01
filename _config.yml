@@ -35,3 +35,11 @@ markdown: kramdown
 kramdown:
   input: GFM
   hard_wrap: false
+
+# Blog
+permalink: /blog/:year/:month/:title/
+excerpt_separator: "<!--more-->"
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

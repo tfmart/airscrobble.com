@@ -6,9 +6,10 @@
       <span>AirScrobble</span>
     </a>
     <nav class="nav__links" aria-label="Main">
-      <a href="{{ '/changelog/' | relative_url }}"{% if page.url == '/changelog/' %} aria-current="page"{% endif %}>What's New</a>
-      <a href="{{ '/presskit/' | relative_url }}"{% if page.url == '/presskit/' %} aria-current="page"{% endif %}>Press Kit</a>
-      <a href="mailto:{{ site.email_address }}">Support</a>
+      {% assign links = "What's New|/changelog/;Blog|/blog/;FAQ|/faq/;Press Kit|/presskit/" | split: ";" %}
+      {% for l in links %}{% assign parts = l | split: "|" %}
+      <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] or page.url contains '/blog/' and parts[1] == '/blog/' %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
+      {% endfor %}
     </nav>
     <a class="nav__cta" href="{{ site.appstore_link }}">Get the app</a>
   </div>

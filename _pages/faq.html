@@ -1,0 +1,19 @@
+---
+layout: page
+title: Frequently Asked Questions
+eyebrow: Support
+description: Answers to common questions about AirScrobble, Last.fm scrobbling, AirScrobble+ and privacy.
+---
+<p class="page__intro">Everything you might want to know before you start scrobbling. Can't find an answer? Write to <a href="mailto:{{ site.email_address }}">{{ site.email_address }}</a>.</p>
+
+{% for group in site.data.faq %}
+<section class="faq-group">
+  <h2>{{ group.group }}</h2>
+  {% for item in group.questions %}
+  <details class="faq">
+    <summary>{{ item.q }}</summary>
+    <div class="faq__answer">{{ item.a | markdownify }}</div>
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}

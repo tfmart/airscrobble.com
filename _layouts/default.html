@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 {% include head.html %}
-<body class="{% if page.layout == 'page' %}subpage{% else %}home{% endif %}">
+<body class="{% if page.layout == 'page' or page.layout == 'post' %}subpage{% else %}home{% endif %}">
   {% include nav.html %}
   <main id="main">
     {{ content }}

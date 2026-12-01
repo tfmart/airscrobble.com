@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="page post">
+  <header class="page__header">
+    <a class="back" href="{{ '/blog/' | relative_url }}">← Blog</a>
+    <h1>{{ page.title }}</h1>
+    <p class="post__meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {{ page.author | default: site.your_name }}</p>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <footer class="post__footer">
+    <a href="{{ '/blog/' | relative_url }}">← All posts</a>
+    {% include appstore-button.html %}
+  </footer>
+</article>

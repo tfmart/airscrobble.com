@@ -1,0 +1,27 @@
+---
+layout: page
+title: Blog
+eyebrow: News
+description: News, stories and behind-the-scenes notes from the developer of AirScrobble.
+---
+<p class="page__intro">News, stories and behind-the-scenes notes from building AirScrobble.</p>
+
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <a class="post-card" href="{{ post.url | relative_url }}">
+      {% if post.image %}<img class="post-card__image" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
+      <div class="post-card__body">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+        <h2>{{ post.title }}</h2>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
+        <span class="post-card__more">Read more →</span>
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty">No posts yet. Check back soon.</p>
+{% endif %}
