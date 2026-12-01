@@ -471,3 +471,14 @@ h1, h2, h3 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
 }
+
+/* Hero variant: the App Store screenshots' red */
+.hero--red { margin-top: 0; padding-top: clamp(56px, 8vw, 96px); color: #fff; }
+.hero--red::before { background: linear-gradient(180deg, #c1281b 0%, #ee6f64 100%); }
+.hero--red::after { display: none; }
+.hero--red p { color: rgba(255, 255, 255, 0.82); }
+.hero--red .appstore { background: #fff; color: var(--ink); box-shadow: 0 10px 24px -10px rgba(80, 10, 4, 0.45); }
+.hero--red .appstore:hover { background: #fff5f3; }
+.hero--red .object figcaption { color: rgba(255, 255, 255, 0.75); }
+.hero--red .stage__ipad, .hero--red .stage__iphone { filter: drop-shadow(0 40px 50px rgba(80, 10, 4, 0.35)) drop-shadow(0 10px 16px rgba(80, 10, 4, 0.18)); }
+.hero--red + .story { padding-top: clamp(80px, 10vw, 120px); }

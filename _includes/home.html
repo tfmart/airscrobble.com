@@ -1,0 +1,44 @@
+<section class="hero{% if page.hero %} hero--{{ page.hero }}{% endif %}">
+  <div class="hero__copy">
+    <h1>Scrobble everything.</h1>
+    <p>Every song you hear, wherever you hear it, on your Last.fm.</p>
+    {% include appstore-button.html %}
+  </div>
+  <div class="stage" aria-label="AirScrobble on iPad and iPhone, surrounded by the places music comes from">
+    <img class="stage__ipad" src="{{ '/assets/site/hero-ipad.webp' | relative_url }}" width="1600" height="1139" alt="AirScrobble on iPad showing a scrobbled song and its history">
+    <img class="stage__iphone" src="{{ '/assets/site/hero-iphone.webp' | relative_url }}" width="700" height="1431" alt="AirScrobble on iPhone with a matched song">
+    {% assign objects = "vinyl|Vinyl record;airpods|AirPods;coffee|Coffee cup;radio|Radio;video|Video clip;siri|Siri" | split: ";" %}
+    {% for o in objects %}{% assign parts = o | split: "|" %}
+    <figure class="object object--{{ parts[0] }}" role="img" aria-label="3D render: {{ parts[1] }}">
+      <span class="object__body"></span>
+      <figcaption>3D · {{ parts[1] }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="story" aria-labelledby="story-title">
+  <div class="story__head">
+    <h2 id="story-title">Your whole day, scrobbled.</h2>
+    <div class="paddles" aria-hidden="true">
+      <button type="button" class="paddle" data-dir="-1" tabindex="-1"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+      <button type="button" class="paddle" data-dir="1" tabindex="-1"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+    </div>
+  </div>
+  <ul class="gallery" data-gallery>
+    {% for scene in site.data.home.scenes %}
+    <li class="scene scene--{{ scene.color }}">
+      <div class="scene__copy">
+        <h3>{{ scene.title }}</h3>
+        <p>{{ scene.text }}</p>
+      </div>
+      {% include art.html kind="Illustration" label=scene.art %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="closer">
+  <h2>Free on iPhone and iPad.</h2>
+  {% include appstore-button.html %}
+</section>
