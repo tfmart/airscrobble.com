@@ -1,12 +1,9 @@
 ---
 layout: default
-
 ---
 <article class="page">
-  <header class="page__header">
-    <p class="eyebrow">{{ page.eyebrow | default: "AirScrobble" }}</p>
-    <h1>{{ page.title }}</h1>
-  </header>
+  <h1 class="page__title">{{ page.title }}</h1>
+  {% if page.lede %}<p class="page__lede">{{ page.lede }}</p>{% endif %}
   <div class="prose">
     {{ content }}
   </div>

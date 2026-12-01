@@ -1,0 +1,8 @@
+{%- comment -%}
+Placeholder for a future illustration or 3D render.
+Replace the whole <figure> with an <img> once the artwork exists.
+{%- endcomment -%}
+<figure class="art{% if include.kind == '3D render' %} art--render{% endif %}" style="aspect-ratio: {{ include.ratio | default: 'auto' }}" role="img" aria-label="{{ include.kind }}: {{ include.label }}">
+  {% if include.stand_in == 'icon' %}<img class="art__stand-in" src="{{ '/assets/site/icon-512.png' | relative_url }}" alt="" width="512" height="512">{% endif %}
+  <figcaption class="art__tag">{{ include.kind }} · {{ include.label }}</figcaption>
+</figure>

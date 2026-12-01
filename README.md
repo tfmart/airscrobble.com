@@ -4,7 +4,8 @@ The website for [AirScrobble](https://apps.apple.com/us/app/airscrobble/id161836
 
 ## Editing
 
-- **Home page copy**: `_data/home.yml` (steps, feature cards, details grid) and `index.html` (hero, closing sections).
+- **Home page copy**: `_data/home.yml` (story cards) and `index.html` (hero, closer).
+- **Artwork**: `_includes/art.html` draws the placeholders for illustrations and 3D renders; swap each one for an `<img>` when the art exists.
 - **Site settings**: `_config.yml` (App Store link, contact, socials).
 - **Subpages**: `_pages/` (What's New, Press Kit, FAQ, Blog index, Privacy Policy, Terms).
 - **FAQ questions**: `_data/faq.yml`.

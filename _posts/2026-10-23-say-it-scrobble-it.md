@@ -1,7 +1,7 @@
 ---
 title: "AirScrobble 1.15: Say it. Scrobble it."
-description: Scrobble with Siri, whole albums with one tap, Visual Intelligence for records, iPhone Duo support and Continuous Listening through AirPods.
-image: /assets/site/siri-ai.webp
+description: Siri, whole albums, iPhone Duo and more.
+art: Siri glow over a music video
 ---
 
 AirScrobble 1.15 is out, and it's one of the biggest updates yet. Here's a quick tour of what's new.

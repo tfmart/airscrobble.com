@@ -1,35 +1,29 @@
-(function () {
-  var root = document.documentElement;
-  root.classList.add("js");
+document.addEventListener("DOMContentLoaded", function () {
+  // Hairline under the nav once the page scrolls.
+  var nav = document.querySelector("[data-nav]");
+  if (nav) {
+    var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 4); };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
 
-  document.addEventListener("DOMContentLoaded", function () {
-    // Frosted nav once the page scrolls.
-    var nav = document.querySelector("[data-nav]");
-    if (nav) {
-      var onScroll = function () {
-        nav.classList.toggle("is-scrolled", window.scrollY > 8);
-      };
-      onScroll();
-      window.addEventListener("scroll", onScroll, { passive: true });
-    }
-
-    // Fade sections in as they enter the viewport.
-    var items = document.querySelectorAll(".reveal");
-    if (!("IntersectionObserver" in window)) {
-      items.forEach(function (el) { el.classList.add("is-visible"); });
-      return;
-    }
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    items.forEach(function (el, i) {
-      el.style.transitionDelay = (i % 3) * 70 + "ms";
-      observer.observe(el);
+  // Gallery paddles scroll one card at a time and disable at the ends.
+  var gallery = document.querySelector("[data-gallery]");
+  if (!gallery) return;
+  var paddles = document.querySelectorAll(".paddle");
+  var update = function () {
+    var max = gallery.scrollWidth - gallery.clientWidth - 2;
+    paddles[0].disabled = gallery.scrollLeft <= 2;
+    paddles[1].disabled = gallery.scrollLeft >= max;
+  };
+  paddles.forEach(function (p) {
+    p.addEventListener("click", function () {
+      var card = gallery.querySelector(".scene");
+      var step = card ? card.getBoundingClientRect().width + 20 : 400;
+      gallery.scrollBy({ left: step * Number(p.dataset.dir), behavior: "smooth" });
     });
   });
-})();
+  gallery.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+});

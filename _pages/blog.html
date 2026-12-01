@@ -1,27 +1,22 @@
 ---
 layout: page
 title: Blog
-eyebrow: News
-description: News, stories and behind-the-scenes notes from the developer of AirScrobble.
+description: News and notes from the developer of AirScrobble.
 ---
-<p class="page__intro">News, stories and behind-the-scenes notes from building AirScrobble.</p>
-
-{% if site.posts.size > 0 %}
-<ul class="post-list">
+<ul class="posts">
   {% for post in site.posts %}
   <li>
-    <a class="post-card" href="{{ post.url | relative_url }}">
-      {% if post.image %}<img class="post-card__image" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
-      <div class="post-card__body">
+    <a class="post-row" href="{{ post.url | relative_url }}">
+      {% assign cover = post.art | default: "Post cover" %}
+      {% include art.html kind="Illustration" label=cover ratio="4/3" %}
+      <div>
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
         <h2>{{ post.title }}</h2>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
-        <span class="post-card__more">Read more →</span>
+        <p>{{ post.description }}</p>
       </div>
     </a>
   </li>
+  {% else %}
+  <li class="empty">Nothing here yet.</li>
   {% endfor %}
 </ul>
-{% else %}
-<p class="empty">No posts yet. Check back soon.</p>
-{% endif %}

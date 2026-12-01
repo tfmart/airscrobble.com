@@ -1,32 +1,28 @@
-# Questions for the FAQ page. Answers accept Markdown.
-
-- group: The basics
+- group: Basics
   questions:
     - q: What does AirScrobble do?
-      a: AirScrobble identifies the music playing around you, or on your iPhone, with Shazam and scrobbles it to your Last.fm profile. It's for everything Last.fm can't see on its own, like the radio, a DJ set, a café playlist or a record on your turntable.
-    - q: How much does it cost?
-      a: AirScrobble is free to download, and everyone can match and scrobble as many songs as they like. **AirScrobble+** is an optional membership, monthly, yearly or a one-time Lifetime purchase, that unlocks extras such as Album Scrobbling, Visual Intelligence and your full history.
+      a: It recognises the music you hear and scrobbles it to Last.fm.
+    - q: Is it free?
+      a: Yes. Matching and scrobbling are free. AirScrobble+ adds extras like Album Scrobbling.
     - q: Do I need a Last.fm account?
-      a: Not to identify songs or browse your history. To scrobble, love tracks or use the Last.fm actions in Shortcuts, sign in with a free [Last.fm](https://www.last.fm) account.
-    - q: Which devices does it work on?
-      a: AirScrobble runs on iPhone and iPad, including iPhone Duo. Some newer features need a recent iOS version. Scrobbling with Siri requires iOS 27, and Visual Intelligence requires iOS 26 on a compatible device.
+      a: Only to scrobble. Recognising songs works without one.
+    - q: Which devices?
+      a: iPhone and iPad, including iPhone Duo.
 
-- group: Listening and scrobbling
+- group: Listening
   questions:
-    - q: Can it identify music playing on my iPhone?
-      a: Yes. AirScrobble can match songs from music apps, videos and social media feeds playing on your device, even through headphones and AirPods.
-    - q: What is Continuous Listening?
-      a: Instead of matching one song at a time, Continuous Listening keeps listening and scrobbles each new song it hears, even in the background. Follow along in the Dynamic Island or on the Lock Screen, and start or stop it from Control Center or Shortcuts.
+    - q: Can it hear music on my iPhone?
+      a: Yes, from any app, even through AirPods.
+    - q: Can it keep listening?
+      a: Turn on Continuous Listening and it scrobbles every new song, even in the background.
     - q: Can I scrobble a whole album?
-      a: With AirScrobble+, match any song from a record and use **Scrobble Album** to add the rest. Choose the tracks, adjust timestamps, and anything already scrobbled is skipped. You can also point Visual Intelligence at an album cover or barcode to find it.
-    - q: How do I keep wrong songs out of my Last.fm?
-      a: Set an **Auto Scrobble** timer so songs are only scrobbled after you've heard enough of them, add songs or artists to the **Block List**, and use metadata filters to strip tags like “Remastered” or featured-artist credits before scrobbling.
+      a: Match one track, then tap Scrobble Album.
+    - q: How do I avoid wrong scrobbles?
+      a: Set an Auto Scrobble delay, or block songs and artists.
 
-- group: Privacy and support
+- group: Privacy and help
   questions:
-    - q: Does AirScrobble keep my recordings?
-      a: No. AirScrobble doesn't store recordings or share your discoveries with third-party services. Read the [Privacy Policy](/privacypolicy/) for details.
-    - q: Is my history synced between devices?
-      a: Yes. Every match is saved to your History and synced across your devices with iCloud, so you can scrobble it later.
-    - q: I found a bug, or I have an idea. How do I get in touch?
-      a: Write to [support@airscrobble.com](mailto:support@airscrobble.com). Every message is read by the developer.
+    - q: Are recordings kept?
+      a: No. Nothing is stored or shared. See the [Privacy Policy](/privacypolicy/).
+    - q: How do I get help?
+      a: Email [support@airscrobble.com](mailto:support@airscrobble.com).
