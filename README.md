@@ -10,7 +10,7 @@ The website for [AirScrobble](https://apps.apple.com/us/app/airscrobble/id161836
 - **Subpages**: `_pages/` (What's New, Press Kit, FAQ, Blog index, Privacy Policy, Terms).
 - **FAQ questions**: `_data/faq.yml`.
 - **Blog posts**: add Markdown files to `_posts/` named `YYYY-MM-DD-title.md` with `title`, `description` and an optional `image` in the front matter.
-- **Styles and script**: `assets/css/site.css` and `assets/js/site.js`, plain CSS and JS with no build step.
+- **Styles and script**: `assets/css/site.css` and `assets/js/site.js`, plain CSS and JS with no build step. The red look is the `theme-red` class on `<html>` in `_layouts/default.html`.
 - **Images**: web-optimised images live in `assets/site/`; changelog images in `assets/updates/`.
 
 ## Local preview

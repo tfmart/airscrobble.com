@@ -293,7 +293,8 @@ h1, h2, h3 {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-padding-inline: var(--edge);
-  padding: 0 var(--edge) 8px;
+  padding: 0 var(--edge) 64px;
+  margin-bottom: -56px;
   scrollbar-width: none;
 }
 .gallery::-webkit-scrollbar { display: none; }
@@ -473,7 +474,7 @@ h1, h2, h3 {
 }
 
 /* ===== Red theme: the App Store screenshots' gradient across the whole site =====
-   Turned on with ?theme=red (kept while browsing). For comparison with the white site. */
+   Set on <html> in _layouts/default.html. The rules above are the light base it builds on. */
 
 .theme-red {
   --ink: #ffffff;

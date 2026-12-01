@@ -1,13 +1,4 @@
 document.addEventListener("DOMContentLoaded", function () {
-  // Keep the comparison theme while browsing between pages.
-  if (document.documentElement.classList.contains("theme-red")) {
-    document.querySelectorAll('a[href^="/"]').forEach(function (a) {
-      var url = new URL(a.href, location.href);
-      url.searchParams.set("theme", "red");
-      a.href = url.pathname + url.search + url.hash;
-    });
-  }
-
   // Hairline under the nav once the page scrolls.
   var nav = document.querySelector("[data-nav]");
   if (nav) {
