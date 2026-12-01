@@ -1,0 +1,8 @@
+{
+  "setup": "BUNDLE_GEMFILE=.mainframe/Gemfile BUNDLE_PATH=vendor bundle install",
+  "run": {
+    "site": {
+      "command": "BUNDLE_GEMFILE=.mainframe/Gemfile BUNDLE_PATH=vendor bundle exec jekyll serve --host 127.0.0.1 --port $MAINFRAME_PORT --destination .mainframe/_site"
+    }
+  }
+}
