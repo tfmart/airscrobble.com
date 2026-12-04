@@ -1,0 +1,66 @@
+# Press kit content. Download links point at the full press kit until
+# per-group archives exist; swap each `download` for its own zip later.
+
+kit: /assets/presskit/AirScrobble%20Press%20Kit.zip
+contact:
+  name: Tomás Martins
+  role: Designer & Developer
+  email: press@airscrobble.com
+
+links:
+  - label: Website
+    url: https://airscrobble.com
+  - label: App Store
+    url: https://apps.apple.com/us/app/airscrobble/id1618366994
+  - label: X
+    url: https://x.com/tommycadle
+  - label: Bluesky
+    url: "#"
+  - label: YouTube
+    url: "#"
+
+screenshots:
+  - device: iPhone
+    sets:
+      - name: App Store
+        shape: phone
+        images: [appstore-iphone-01, appstore-iphone-02, appstore-iphone-03, appstore-iphone-04]
+      - name: In device
+        shape: phone-framed
+        images: [device-iphone-01, device-iphone-02, device-iphone-03, device-iphone-04]
+      - name: Plain
+        shape: phone
+        images: [plain-iphone-01, plain-iphone-02, plain-iphone-03, plain-iphone-04]
+  - device: iPad
+    sets:
+      - name: App Store
+        shape: tablet
+        images: [appstore-ipad-01, appstore-ipad-02, appstore-ipad-03]
+      - name: In device
+        shape: tablet-framed
+        images: [device-ipad-01, device-ipad-02, device-ipad-03]
+      - name: Plain
+        shape: tablet
+        images: [plain-ipad-01, plain-ipad-02, plain-ipad-03]
+
+release:
+  version: "1.15"
+  title: Say it. Scrobble it.
+  date: October 23, 2026
+  embargo: None
+  tldr: Scrobble with Siri, scrobble whole albums, find records with Visual Intelligence, and use AirScrobble on iPhone Duo.
+  requirements: iOS 26 or later. Siri scrobbling requires iOS 27.
+  beta: "#"
+  features:
+    - title: Scrobble with Siri
+      text: Say “Add this song to AirScrobble” while a song plays on screen.
+      image: /assets/site/siri-ai.webp
+    - title: Album Scrobbling
+      text: Match one track and scrobble the rest of the album.
+      image: /assets/site/album-scrobble.webp
+    - title: Visual Intelligence
+      text: Point the camera at a record to find and scrobble it.
+      image: /assets/site/visual-album-scrobble.webp
+    - title: iPhone Duo
+      text: History and the current song side by side when unfolded.
+      image: /assets/site/iphone-duo.webp

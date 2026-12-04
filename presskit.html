@@ -1,0 +1,154 @@
+---
+layout: default
+title: Press Kit
+permalink: /presskit/
+description: Screenshots, icons, logos and review guides for covering AirScrobble.
+---
+{% assign press = site.data.press %}
+<div class="press">
+
+  <header class="press__head">
+    <h1 class="page__title">Press Kit</h1>
+    <p class="page__lede">Everything you need to cover AirScrobble.</p>
+    <div class="press__actions">
+      <a class="appstore" href="{{ press.kit | relative_url }}" download>Download everything</a>
+      <a class="ghost" href="mailto:{{ press.contact.email }}?subject=AirScrobble%20review%20access">Request review access</a>
+    </div>
+    <nav class="press__toc" aria-label="On this page">
+      <a href="#contact">Contact</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#images">Icon and images</a>
+      <a href="#logos">Logos</a>
+      <a href="#guide">Review guide</a>
+      <a href="#release">Version {{ press.release.version }}</a>
+    </nav>
+  </header>
+
+  <section class="sheet sheet--split" id="contact">
+    <div>
+      <h2>Press contact</h2>
+      <p class="contact__name">{{ press.contact.name }}</p>
+      <p class="contact__role">{{ press.contact.role }}</p>
+      <a class="contact__email" href="mailto:{{ press.contact.email }}">{{ press.contact.email }}</a>
+    </div>
+    <div>
+      <h2>Quick links</h2>
+      <ul class="quicklinks">
+        {% for l in press.links %}<li><a href="{{ l.url }}">{{ l.label }}<span aria-hidden="true">↗</span></a></li>{% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sheet" id="screenshots">
+    <h2>Screenshots</h2>
+    {% for group in press.screenshots %}
+    <div class="shots">
+      <h3>{{ group.device }}</h3>
+      {% for set in group.sets %}
+      <div class="shots__set">
+        <div class="shots__bar">
+          <p>{{ set.name }}</p>
+          <a class="dl" href="{{ press.kit | relative_url }}" download>Download</a>
+        </div>
+        <div class="shots__row shots__row--{{ set.shape }}">
+          {% for img in set.images %}<img src="{{ '/assets/press/' | append: img | append: '.webp' | relative_url }}" alt="" loading="lazy">{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="sheet" id="images">
+    <h2>Icon and images</h2>
+    <div class="tiles">
+      <figure class="tile">
+        <div class="tile__art tile__art--icon"><img src="{{ '/assets/press/icon.png' | relative_url }}" alt="AirScrobble app icon" width="512" height="512"></div>
+        <figcaption>App icon<a class="dl" href="{{ '/assets/press/icon.png' | relative_url }}" download>PNG</a></figcaption>
+      </figure>
+      <figure class="tile">
+        <div class="tile__art tile__art--icon tile__art--dark"><img src="{{ '/assets/press/icon-dark.png' | relative_url }}" alt="AirScrobble app icon, dark" width="512" height="512"></div>
+        <figcaption>Dark icon<a class="dl" href="{{ '/assets/press/icon-dark.png' | relative_url }}" download>PNG</a></figcaption>
+      </figure>
+      <figure class="tile">
+        {% include art.html kind="Image" label="Icon, square corners" %}
+        <figcaption>Square icon<a class="dl" href="#">PNG</a></figcaption>
+      </figure>
+      <figure class="tile tile--wide">
+        {% include art.html kind="Photo" label="Lifestyle: scrobbling at a record store" %}
+        <figcaption>Lifestyle<a class="dl" href="#">JPG</a></figcaption>
+      </figure>
+      <figure class="tile">
+        {% include art.html kind="3D render" label="Hero objects" %}
+        <figcaption>3D renders<a class="dl" href="#">PNG</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sheet" id="logos">
+    <h2>Logos</h2>
+    <div class="logos">
+      <figure class="logo">
+        <div class="logo__art"><span class="wordmark"><img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="">AirScrobble</span></div>
+        <figcaption>Primary<span><a class="dl" href="#">PNG</a><a class="dl" href="#">SVG</a></span></figcaption>
+      </figure>
+      <figure class="logo">
+        <div class="logo__art logo__art--reversed"><span class="wordmark"><img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="">AirScrobble</span></div>
+        <figcaption>Reversed<span><a class="dl" href="#">PNG</a><a class="dl" href="#">SVG</a></span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sheet prose-lite" id="guide">
+    <h2>Review guide</h2>
+    <p class="guide__lede">AirScrobble scrobbles the music you hear in real life to Last.fm. It recognises songs around you, in any app on your iPhone, in your videos, and on your records.</p>
+    <div class="guide__cols">
+      <div>
+        <h3>Main features</h3>
+        <ul>
+          <li>Identify songs around you or playing on your iPhone</li>
+          <li>Continuous Listening in the background</li>
+          <li>Scrobble songs from videos in Photos</li>
+          <li>Scrobble whole albums, or find them with Visual Intelligence</li>
+          <li>Scrobble with Siri</li>
+          <li>History synced with iCloud</li>
+        </ul>
+        <h3>Try it in a review</h3>
+        <ol>
+          <li>Play a song nearby and tap the mic.</li>
+          <li>Turn on Continuous Listening and lock the phone.</li>
+          <li>Match a song from an album, then tap Scrobble Album.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>What people say</h3>
+        <blockquote>“AirScrobble is immediately ready for use again.”<cite>Alex Olma, iPhoneBlog.de</cite></blockquote>
+        <blockquote>“It let me convert my old mixtapes into Apple Music playlists.”<cite>App Store review</cite></blockquote>
+        <h3>Pricing</h3>
+        <p>Free, with AirScrobble+ at $0.99 a month, $7.49 a year, or $24.99 once.</p>
+        <p><a href="{{ '/faq/' | relative_url }}">Read the FAQ</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet prose-lite" id="release">
+    <h2>Version {{ press.release.version }}: {{ press.release.title }}</h2>
+    <dl class="release__facts">
+      <div><dt>Release</dt><dd>{{ press.release.date }}</dd></div>
+      <div><dt>Embargo</dt><dd>{{ press.release.embargo }}</dd></div>
+      <div><dt>Requires</dt><dd>{{ press.release.requirements }}</dd></div>
+      <div><dt>Beta</dt><dd><a href="{{ press.release.beta }}">TestFlight</a></dd></div>
+    </dl>
+    <p class="release__tldr"><strong>TL;DR</strong> {{ press.release.tldr }}</p>
+    <div class="release__features">
+      {% for f in press.release.features %}
+      <figure>
+        <img src="{{ f.image | relative_url }}" alt="{{ f.title }}" loading="lazy">
+        <figcaption><strong>{{ f.title }}</strong>{{ f.text }}<a class="dl" href="{{ f.image | relative_url }}" download>Download</a></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="release__links"><a href="{{ '/changelog/' | relative_url }}">Full release notes</a><a href="{{ '/faq/' | relative_url }}">Support and FAQ</a></p>
+  </section>
+
+</div>
