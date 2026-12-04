@@ -16,11 +16,10 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     </div>
     <nav class="press__toc" aria-label="On this page">
       <a href="#contact">Contact</a>
+      <a href="#about">About</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#images">Icon and images</a>
       <a href="#logos">Logos</a>
-      <a href="#guide">Review guide</a>
-      <a href="#release">Version {{ press.release.version }}</a>
     </nav>
   </header>
 
@@ -36,6 +35,40 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
       <ul class="quicklinks">
         {% for l in press.links %}<li><a href="{{ l.url }}">{{ l.label }}<span aria-hidden="true">↗</span></a></li>{% endfor %}
       </ul>
+    </div>
+  </section>
+
+  <section class="sheet prose-lite" id="about">
+    <h2>About AirScrobble</h2>
+    <p class="guide__lede">AirScrobble scrobbles the music you hear in real life to Last.fm.</p>
+    <p class="guide__story">Last.fm only knows what you stream. AirScrobble fills in the rest of the day: the café playlist, the song in someone's video, the record on the turntable, the whole party. It uses Shazam to recognise songs wherever they play and logs them to your profile.</p>
+
+    <div class="features">
+      {% for f in press.features %}
+      <figure class="feature">
+        <img src="{{ '/assets/press/' | append: f.image | append: '.webp' | relative_url }}" alt="" loading="lazy">
+        <figcaption><strong>{{ f.title }}</strong>{{ f.text }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+
+    <div class="guide__cols">
+      <div>
+        <h3>Try it in a review</h3>
+        <ol>
+          <li>Play a song nearby and tap the mic.</li>
+          <li>Turn on Continuous Listening and lock the phone.</li>
+          <li>Match a song from an album, then tap Scrobble Album.</li>
+        </ol>
+        <h3>Pricing</h3>
+        <p>Free, with AirScrobble+ at $0.99 a month, $7.49 a year, or $24.99 once.</p>
+        <p><a href="{{ '/faq/' | relative_url }}">Read the FAQ</a></p>
+      </div>
+      <div>
+        <h3>What people say</h3>
+        <blockquote>“AirScrobble is immediately ready for use again.”<cite>Alex Olma, iPhoneBlog.de</cite></blockquote>
+        <blockquote>“It let me convert my old mixtapes into Apple Music playlists.”<cite>App Store review</cite></blockquote>
+      </div>
     </div>
   </section>
 
@@ -97,58 +130,6 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
         <figcaption>Reversed<span><a class="dl" href="#">PNG</a><a class="dl" href="#">SVG</a></span></figcaption>
       </figure>
     </div>
-  </section>
-
-  <section class="sheet prose-lite" id="guide">
-    <h2>Review guide</h2>
-    <p class="guide__lede">AirScrobble scrobbles the music you hear in real life to Last.fm. It recognises songs around you, in any app on your iPhone, in your videos, and on your records.</p>
-    <div class="guide__cols">
-      <div>
-        <h3>Main features</h3>
-        <ul>
-          <li>Identify songs around you or playing on your iPhone</li>
-          <li>Continuous Listening in the background</li>
-          <li>Scrobble songs from videos in Photos</li>
-          <li>Scrobble whole albums, or find them with Visual Intelligence</li>
-          <li>Scrobble with Siri</li>
-          <li>History synced with iCloud</li>
-        </ul>
-        <h3>Try it in a review</h3>
-        <ol>
-          <li>Play a song nearby and tap the mic.</li>
-          <li>Turn on Continuous Listening and lock the phone.</li>
-          <li>Match a song from an album, then tap Scrobble Album.</li>
-        </ol>
-      </div>
-      <div>
-        <h3>What people say</h3>
-        <blockquote>“AirScrobble is immediately ready for use again.”<cite>Alex Olma, iPhoneBlog.de</cite></blockquote>
-        <blockquote>“It let me convert my old mixtapes into Apple Music playlists.”<cite>App Store review</cite></blockquote>
-        <h3>Pricing</h3>
-        <p>Free, with AirScrobble+ at $0.99 a month, $7.49 a year, or $24.99 once.</p>
-        <p><a href="{{ '/faq/' | relative_url }}">Read the FAQ</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sheet prose-lite" id="release">
-    <h2>Version {{ press.release.version }}: {{ press.release.title }}</h2>
-    <dl class="release__facts">
-      <div><dt>Release</dt><dd>{{ press.release.date }}</dd></div>
-      <div><dt>Embargo</dt><dd>{{ press.release.embargo }}</dd></div>
-      <div><dt>Requires</dt><dd>{{ press.release.requirements }}</dd></div>
-      <div><dt>Beta</dt><dd><a href="{{ press.release.beta }}">TestFlight</a></dd></div>
-    </dl>
-    <p class="release__tldr"><strong>TL;DR</strong> {{ press.release.tldr }}</p>
-    <div class="release__features">
-      {% for f in press.release.features %}
-      <figure>
-        <img src="{{ f.image | relative_url }}" alt="{{ f.title }}" loading="lazy">
-        <figcaption><strong>{{ f.title }}</strong>{{ f.text }}<a class="dl" href="{{ f.image | relative_url }}" download>Download</a></figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-    <p class="release__links"><a href="{{ '/changelog/' | relative_url }}">Full release notes</a><a href="{{ '/faq/' | relative_url }}">Support and FAQ</a></p>
   </section>
 
 </div>

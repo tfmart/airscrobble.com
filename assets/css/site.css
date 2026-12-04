@@ -737,3 +737,13 @@ h1, h2, h3 {
 .tile--wide .art { aspect-ratio: auto !important; }
 .tile .art--render .art__tag { bottom: 12px; text-align: left; }
 .prose-lite .dl { color: var(--coral); text-decoration: none; }
+
+/* Press kit: header aligned with the sheets */
+.theme-red .press .page__title,
+.theme-red .press .page__lede { margin-left: 0; margin-right: 0; }
+.guide__story { margin-bottom: 28px; font-size: 17px; }
+.features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 36px; }
+.feature img { width: 100%; border-radius: 18px; background: var(--paper-2); }
+.feature figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 12px; color: var(--ink-2); font-size: 15px; line-height: 1.4; }
+.feature strong { color: var(--ink); font-size: 16px; }
+@media (max-width: 760px) { .features { grid-template-columns: 1fr 1fr; } }
