@@ -4,6 +4,67 @@ title: What's New
 include_in_header: true
 ---
 
+# AirScrobble 1.16.0: Home Sweet Update
+
+## Scrobble from your Home Screen
+
+You can now scrobble what you're listening to without needing to open the app! Add the new AirScrobble widget to your Home Screen, tap the record button, and the song playing will show up right there with its artwork, ready to go to your Last.fm profile with another tap. When the next song starts, just tap the microphone again to log it too.
+
+If you have Auto Scrobble turned on, you don't even need that second tap: the widget counts down and scrobbles the song for you, and you can cancel it right from the widget if it's not what you're playing. Everything stays in sync with the app, so songs scrobbled from the widget also show up as scrobbled in AirScrobble.
+
+The widget comes in small, medium, and large sizes, takes on the colors of the album artwork, and also works with tinted and clear Home Screens. Together with the Control Center controls, which you can also add to your Lock Screen or the Action Button, you can now scrobble from pretty much anywhere on your iPhone.
+
+<p align="center">
+  <img src="{{ '/assets/updates/ios27/Home%20Screen%20Widgets.png' | relative_url }}" alt="AirScrobble widget showing a scrobbled song on the Home Screen of an iPhone Duo" width="600" />
+</p>
+
+## Olá, Brasil!
+
+AirScrobble is now available in Brazilian Portuguese! Everything has been translated, from the app itself to the widgets, Live Activities, and Shortcuts actions, so you can scrobble in your own language wherever you use AirScrobble.
+
+If your iPhone is already set to Brazilian Portuguese, the app will switch automatically. You can also choose the app's language on its own in the Settings app, under AirScrobble > Language.
+
+And to celebrate, AirScrobble+ Lifetime, a one-time purchase, now has a lower price in Brazil!
+
+<p align="center">
+  <img src="{{ '/assets/updates/ios27/Portuguese.png' | relative_url }}" alt="AirScrobble in Brazilian Portuguese" width="600" loading="lazy" />
+</p>
+
+## Bug fixes and improvements
+
+- Fixed an issue where AirScrobble+ subscribers could briefly lose access to premium features, like Continuous Listening and Album Scrobbling, right after opening the app.
+- Fixed signing in to Last.fm getting stuck if you entered your email address instead of your username. The app now lets you know right away to use your username.
+- Blocking a song or artist now shows a confirmation, so you know it won't show up in your matches anymore.
+- Added VoiceOver labels to more buttons and controls across the app.
+- You can now skip the permissions step when setting up the app and grant them later.
+
+As always, if you need any help with the app or want to share what you'd like to see next, let me know at [support@airscrobble.com](mailto:support@airscrobble.com)!
+
+<details class="changelog-release" id="version-1152" markdown="1">
+<summary>Version 1.15.2</summary>
+<div class="changelog-notes" markdown="1">
+
+- General improvements and bug fixes.
+
+</div>
+</details>
+
+<details class="changelog-release" id="version-1151" markdown="1">
+<summary>Version 1.15.1</summary>
+<div class="changelog-notes" markdown="1">
+
+- Fixed “View on Last.fm” options not opening links on iOS 27.
+- When “Add to Shazam Library” is on, deleting a song from your history now also removes it from your Shazam Library.
+- Fixed Live Activities ending before Continuous Listening had fully stopped.
+- Fixed the record button layout across different screen sizes.
+
+</div>
+</details>
+
+<details class="changelog-release" id="version-1150" markdown="1">
+<summary>Version 1.15.0</summary>
+<div class="changelog-notes" markdown="1">
+
 # AirScrobble 1.15.0: Say it. Scrobble it.
 
 ## Scrobble songs with Siri
@@ -13,7 +74,7 @@ You can now say “Add this song to AirScrobble” to scrobble a song from what 
 *Requires iOS 27 and a compatible device.*
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/Siri%20AI.png' | relative_url }}" alt="Scrobble songs with Siri in AirScrobble" width="600" />
+  <img src="{{ '/assets/updates/ios27/Siri%20AI.png' | relative_url }}" alt="Scrobble songs with Siri in AirScrobble" width="600" loading="lazy" />
 </p>
 
 ## iPhone Duo support
@@ -60,7 +121,8 @@ You can also use Visual Intelligence to find an album from its cover! Point your
 - Improved scrobble status in History when Last.fm corrects a song's metadata.
 - Fixed account information not refreshing when signing in from another screen.
 
-As always, if you need any help with the app or want to share what you'd like to see next, let me know at [support@airscrobble.com](mailto:support@airscrobble.com)!
+</div>
+</details>
 
 <details class="changelog-release" id="version-1142" markdown="1">
 <summary>Version 1.14.2</summary>
