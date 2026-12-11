@@ -6,6 +6,7 @@ The website for [AirScrobble](https://apps.apple.com/us/app/airscrobble/id161836
 
 - **Home page copy**: `_data/home.yml` (story cards) and `index.html` (hero, closer).
 - **Hero devices**: `assets/site/hero-ipad.webp` and `assets/site/hero-iphone.webp`. To swap one, replace the file with a transparent image cropped tight to the device, and update its `width` and `height` in `_includes/home.html`.
+- **Hero objects**: `assets/site/objects/`, rendered by `_tools/hero-objects.py` (Blender). Edit the script to change a colour, shape or angle.
 - **Artwork**: `_includes/art.html` draws the placeholders for illustrations and 3D renders; swap each one for an `<img>` when the art exists.
 - **Site settings**: `_config.yml` (App Store link, contact, socials).
 - **Subpages**: `_pages/` (What's New, Press Kit, FAQ, Blog index, Privacy Policy, Terms).

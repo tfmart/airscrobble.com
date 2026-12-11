@@ -239,50 +239,29 @@ h1, h2, h3 {
 .stage__ipad { left: 16%; top: 2%; width: 58%; }
 .stage__iphone { left: 58%; top: 24%; width: 32%; animation-delay: -3s; animation-duration: 6s; }
 
-/* Placeholders for the 3D renders: solid colour, lit from above */
+/* 3D objects: where the music comes from. Rendered by _tools/hero-objects.py */
 .object {
   position: absolute;
-  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  filter: drop-shadow(0 22px 22px rgba(80, 10, 4, 0.32));
   animation: float 8s var(--ease) infinite alternate;
 }
 
-.object__body {
-  display: block;
-  width: 100%; aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--c);
-  box-shadow:
-    inset 0 -10px 18px rgba(0, 0, 0, 0.16),
-    inset 0 8px 14px rgba(255, 255, 255, 0.45),
-    0 24px 30px -12px var(--shadow, rgba(20, 18, 16, 0.3));
-}
-
-.object figcaption {
-  font-size: 11px; font-weight: 600; color: var(--ink-3);
-  white-space: nowrap;
-}
-
-.object--vinyl   { --c: #1f1c1a; left: 0%;  top: 30%; width: 13%; animation-delay: -1s; }
-.object--vinyl .object__body { box-shadow: inset 0 0 0 18px #2c2826, inset 0 0 0 40px #1f1c1a, inset 0 0 0 46px var(--coral), 0 24px 30px -12px rgba(20,18,16,.35); }
-.object--airpods { --c: #ffffff; left: 6%; top: 76%; width: 9%; animation-delay: -4s; }
-.object--airpods .object__body { border-radius: 40%; box-shadow: inset 0 -8px 14px rgba(0,0,0,.08), inset 0 6px 10px #fff, 0 20px 28px -12px rgba(20,18,16,.25); }
-.object--coffee  { --c: var(--orange); left: 82%; top: 0%; width: 10%; animation-delay: -2s; --shadow: rgba(255, 138, 61, 0.5); }
-.object--radio   { --c: var(--yellow); left: 88%; top: 52%; width: 11%; animation-delay: -5s; --shadow: rgba(255, 210, 63, 0.6); }
-.object--radio .object__body { border-radius: 28%; }
-.object--video   { --c: var(--blue); left: 6%; top: -2%; width: 8%; animation-delay: -6s; --shadow: rgba(47, 107, 255, 0.45); }
-.object--video .object__body { border-radius: 26%; }
-.object--siri    { --c: var(--pink); left: 44%; top: 84%; width: 7%; animation-delay: -3.5s; --shadow: rgba(255, 95, 143, 0.5); }
+.object--vinyl   { left: -2%; top: 29%; width: 17%; animation-delay: -1s; }
+.object--airpods { left: 3%;  top: 70%; width: 13%; animation-delay: -4s; }
+.object--coffee  { left: 80%; top: -5%; width: 16%; animation-delay: -2s; }
+.object--radio   { left: 87%; top: 46%; width: 16%; animation-delay: -5s; }
+.object--video   { left: 2%;  top: -4%; width: 13%; animation-delay: -6s; }
+.object--siri    { left: 43%; top: 84%; width: 9%;  animation-delay: -3.5s; }
 
 @media (max-width: 720px) {
   .stage { aspect-ratio: 1040 / 760; margin-bottom: 32px; }
   .stage__ipad { left: 4%; width: 74%; }
   .stage__iphone { left: 58%; width: 42%; top: 24%; }
-  .object figcaption { display: none; }
   .object--airpods, .object--siri { display: none; }
-  .object--vinyl { left: 0%; top: 86%; width: 14%; }
-  .object--coffee { left: 84%; top: 2%; width: 12%; }
-  .object--radio { left: 88%; top: 86%; width: 11%; }
-  .object--video { left: -2%; top: -6%; width: 10%; }
+  .object--vinyl { left: -1%; top: 80%; width: 21%; }
+  .object--coffee { left: 80%; top: -3%; width: 20%; }
+  .object--radio { left: 83%; top: 74%; width: 19%; }
+  .object--video { left: -3%; top: -10%; width: 17%; }
 }
 
 /* Story gallery: horizontal scroll-snap, like Apple's and Shazam's */
