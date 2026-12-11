@@ -237,7 +237,7 @@ h1, h2, h3 {
 }
 
 .stage__ipad { left: 15%; top: 4%; width: 62%; }
-.stage__iphone { left: 66%; top: 22%; width: 19%; animation-delay: -3s; animation-duration: 6s; }
+.stage__iphone { left: 58%; top: 24%; width: 32%; animation-delay: -3s; animation-duration: 6s; }
 
 /* Placeholders for the 3D renders: solid colour, lit from above */
 .object {
@@ -271,12 +271,12 @@ h1, h2, h3 {
 .object--radio .object__body { border-radius: 28%; }
 .object--video   { --c: var(--blue); left: 6%; top: -2%; width: 8%; animation-delay: -6s; --shadow: rgba(47, 107, 255, 0.45); }
 .object--video .object__body { border-radius: 26%; }
-.object--siri    { --c: var(--pink); left: 54%; top: 84%; width: 7%; animation-delay: -3.5s; --shadow: rgba(255, 95, 143, 0.5); }
+.object--siri    { --c: var(--pink); left: 44%; top: 84%; width: 7%; animation-delay: -3.5s; --shadow: rgba(255, 95, 143, 0.5); }
 
 @media (max-width: 720px) {
-  .stage { aspect-ratio: 1040 / 760; }
+  .stage { aspect-ratio: 1040 / 760; margin-bottom: 32px; }
   .stage__ipad { left: 4%; width: 74%; }
-  .stage__iphone { left: 68%; width: 26%; top: 26%; }
+  .stage__iphone { left: 58%; width: 42%; top: 24%; }
   .object figcaption { display: none; }
   .object--airpods, .object--siri { display: none; }
   .object--vinyl { left: -4%; top: 62%; width: 16%; }

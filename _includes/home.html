@@ -6,7 +6,7 @@
   </div>
   <div class="stage" aria-label="AirScrobble on iPad and iPhone, surrounded by the places music comes from">
     <img class="stage__ipad" src="{{ '/assets/site/hero-ipad.webp' | relative_url }}" width="1600" height="1139" alt="AirScrobble on iPad showing a scrobbled song and its history">
-    <img class="stage__iphone" src="{{ '/assets/site/hero-iphone.webp' | relative_url }}" width="700" height="1431" alt="AirScrobble on iPhone with a matched song">
+    <img class="stage__iphone" src="{{ '/assets/site/hero-iphone.webp' | relative_url }}" width="1000" height="1315" alt="AirScrobble on iPhone with a matched song">
     {% assign objects = "vinyl|Vinyl record;airpods|AirPods;coffee|Coffee cup;radio|Radio;video|Video clip;siri|Siri" | split: ";" %}
     {% for o in objects %}{% assign parts = o | split: "|" %}
     <figure class="object object--{{ parts[0] }}" role="img" aria-label="3D render: {{ parts[1] }}">
