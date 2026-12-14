@@ -1,0 +1,17 @@
+# Local preview of the GitHub Pages site on modern Ruby (4.x), which the
+# root Gemfile's `github-pages` gem no longer supports. Same Jekyll 3.10 and
+# Markdown setup GitHub Pages builds with, plus gems Ruby stopped bundling.
+source "https://rubygems.org"
+
+gem "jekyll", "~> 3.10"
+gem "liquid", ">= 4.0.4"
+gem "kramdown", "~> 2.4"
+gem "kramdown-parser-gfm"
+gem "jekyll-sass-converter", "~> 1.5"
+
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
+gem "ostruct"
+gem "webrick"
