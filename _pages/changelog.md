@@ -4,6 +4,23 @@ title: What's New
 include_in_header: true
 ---
 
+### `Version 1.16.1`
+
+- On iOS 27.3 and later, you can now ask Siri to scrobble songs directly, instead of asking it to add them to your library with AirScrobble. Requires Siri with Apple Intelligence. For example:
+  - “Scrobble the song Mary sent me in Messages with AirScrobble”
+  - “Scrobble this with AirScrobble” while a song is on screen
+  - “Scrobble Vogue by Don Toliver with AirScrobble”
+- Fixed starting Continuous Listening with Siri on iOS 27.3.
+- Signing in to Last.fm now shows clearer progress and error messages.
+- The Live Activity no longer keeps the previous song's color when a new song is matched.
+- Finished Live Activities now dismiss themselves after a few minutes.
+- The close button on the AirScrobble+ screen is easier to reach on iPhone Duo.
+- Fixed missing Portuguese (Brazil) translations.
+
+<details class="changelog-release" id="version-1160" markdown="1">
+<summary>Version 1.16.0</summary>
+<div class="changelog-notes" markdown="1">
+
 # AirScrobble 1.16.0: Home Sweet Update
 
 ## Scrobble from your Home Screen
@@ -39,6 +56,9 @@ And to celebrate, AirScrobble+ Lifetime, a one-time purchase, now has a lower pr
 - You can now skip the permissions step when setting up the app and grant them later.
 
 As always, if you need any help with the app or want to share what you'd like to see next, let me know at [support@airscrobble.com](mailto:support@airscrobble.com)!
+
+</div>
+</details>
 
 <details class="changelog-release" id="version-1152" markdown="1">
 <summary>Version 1.15.2</summary>
