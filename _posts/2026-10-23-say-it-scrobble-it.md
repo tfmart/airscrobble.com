@@ -1,10 +1,10 @@
 ---
-title: "AirScrobble 1.15: Say it. Scrobble it."
+title: "AirScrobble 1.15.0: Say it. Scrobble it."
 description: Siri, whole albums, iPhone Duo and more.
 art: Siri glow over a music video
 ---
 
-AirScrobble 1.15 is out, and it's one of the biggest updates yet. Here's a quick tour of what's new.
+AirScrobble 1.15.0 is out, and it's one of the biggest updates yet. Here's a quick tour of what's new.
 
 <!--more-->
 
