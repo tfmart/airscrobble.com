@@ -52,11 +52,11 @@ features:
     text: Identify songs around you, from a café speaker to a car radio.
     image: plain-iphone-01
   - title: Any app, any video
-    text: Recognise music playing on your iPhone, even through AirPods, or in videos from Photos.
+    text: Recognize music playing on your iPhone, even through AirPods, or in videos from Photos.
     image: plain-iphone-03
   - title: Whole albums
     text: Match one track and scrobble the record, or find it with Visual Intelligence.
     image: plain-iphone-04
-  - title: Every song, remembered
-    text: History syncs with iCloud, so nothing heard is lost.
+  - title: History on all your devices
+    text: Every song you identify is saved, so you can come back and scrobble it later.
     image: plain-iphone-02
