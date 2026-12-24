@@ -13,7 +13,7 @@ You can now say “Add this song to AirScrobble” to scrobble a song from what 
 *Requires iOS 27 and a compatible device.*
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/Siri%20AI.png' | relative_url }}" alt="Scrobble songs with Siri in AirScrobble" width="600" />
+  <img src="{{ '/assets/site/siri-ai.webp' | relative_url }}" alt="Scrobble songs with Siri in AirScrobble" width="600" height="600" />
 </p>
 
 ## iPhone Duo support
@@ -21,7 +21,7 @@ You can now say “Add this song to AirScrobble” to scrobble a song from what 
 AirScrobble has been adapted for iPhone Duo! You can view your history alongside the current song when unfolded, and the app adjusts its layout as you fold or rotate your device.
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/iPhone%20Duo.png' | relative_url }}" alt="AirScrobble on iPhone Duo" width="600" loading="lazy" />
+  <img src="{{ '/assets/site/iphone-duo.webp' | relative_url }}" alt="AirScrobble on iPhone Duo" width="600" height="600" loading="lazy" />
 </p>
 
 ## Continuous Listening improvements
@@ -29,7 +29,7 @@ AirScrobble has been adapted for iPhone Duo! You can view your history alongside
 Continuous Listening can once again identify songs playing on your iPhone or iPad, including through headphones and AirPods! You can also start and stop listening from Control Center, or use the new Start Continuous Listening action in Shortcuts to start a new session without opening the app.
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/Auto%20Match%20is%20Back.png' | relative_url }}" alt="Continuous Listening in AirScrobble" width="600" loading="lazy" />
+  <img src="{{ '/assets/site/auto-match-is-back.webp' | relative_url }}" alt="Continuous Listening in AirScrobble" width="600" height="600" loading="lazy" />
 </p>
 
 ## Scrobble entire albums
@@ -41,7 +41,7 @@ The app calculates timestamps for each song, but you can also edit them yourself
 *Requires AirScrobble+.*
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/Album%20Scrobble.png' | relative_url }}" alt="Review album tracks before scrobbling in AirScrobble" width="600" loading="lazy" />
+  <img src="{{ '/assets/site/album-scrobble.webp' | relative_url }}" alt="Review album tracks before scrobbling in AirScrobble" width="600" height="600" loading="lazy" />
 </p>
 
 ## Find albums with Visual Intelligence
@@ -51,7 +51,7 @@ You can also use Visual Intelligence to find an album from its cover! Point your
 *Requires iOS 26, a compatible device, and AirScrobble+.*
 
 <p align="center">
-  <img src="{{ '/assets/updates/ios27/Visual%20Album%20Scrobble.png' | relative_url }}" alt="Find albums with Visual Intelligence and AirScrobble" width="600" loading="lazy" />
+  <img src="{{ '/assets/site/visual-album-scrobble.webp' | relative_url }}" alt="Find albums with Visual Intelligence and AirScrobble" width="600" height="600" loading="lazy" />
 </p>
 
 ## Bug fixes
