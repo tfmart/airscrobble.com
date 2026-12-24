@@ -5,8 +5,7 @@ layout: default
   <a class="back" href="{{ '/blog/' | relative_url }}">Blog</a>
   <h1 class="page__title">{{ page.title }}</h1>
   <p class="post__date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
-  {% assign cover = page.art | default: "Post cover" %}
-  {% include art.html kind="Illustration" label=cover ratio="16/9" %}
+  {% if page.image %}<img class="post__cover" src="{{ page.image | relative_url }}" alt="">{% endif %}
   <div class="prose">
     {{ content }}
   </div>

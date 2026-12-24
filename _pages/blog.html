@@ -6,9 +6,8 @@ description: News and notes from the developer of AirScrobble.
 <ul class="posts">
   {% for post in site.posts %}
   <li>
-    <a class="post-row" href="{{ post.url | relative_url }}">
-      {% assign cover = post.art | default: "Post cover" %}
-      {% include art.html kind="Illustration" label=cover ratio="4/3" %}
+    <a class="post-row{% unless post.image %} post-row--text{% endunless %}" href="{{ post.url | relative_url }}">
+      {% if post.image %}<img class="post-row__cover" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
       <div>
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
         <h2>{{ post.title }}</h2>
