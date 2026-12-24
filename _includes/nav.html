@@ -6,7 +6,7 @@
       <span>AirScrobble</span>
     </a>
     <nav class="nav__links" aria-label="Main">
-      {% assign links = "What's New|/changelog/;FAQ|/faq/;Press Kit|/presskit/" | split: ";" %}
+      {% assign links = "What’s New|/changelog/;FAQ|/faq/;Press Kit|/presskit/" | split: ";" %}
       {% for l in links %}{% assign parts = l | split: "|" %}
       <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
       {% endfor %}

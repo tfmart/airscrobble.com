@@ -22,12 +22,12 @@ scenes:
     text: Scrobble an entire album by matching just one track, with accurate timestamps worked out from where you are in it.
     color: green
     image: albums
-    alt: AirScrobble's album screen listing the tracks to scrobble, next to the album's CD case
+    alt: AirScrobble’s album screen listing the tracks to scrobble, next to the album’s CD case
   - title: Widgets and controls
     text: Scrobble a single song or start Continuous Listening from the Home Screen, Lock Screen, Control Center or Action Button.
     color: yellow
     image: widgets
-    alt: AirScrobble's Home Screen widget and its Identify a Song and Continuous Listening controls
+    alt: AirScrobble’s Home Screen widget and its Identify a Song and Continuous Listening controls
   - title: Siri
     text: Ask Siri to scrobble a song with AirScrobble, whether it’s on your screen, shared with you or playing right now.
     color: sky
