@@ -1,28 +1,40 @@
-# Home page story. Each scene is one card in the gallery.
-# art: what the illustration placeholder should become.
+# Home page carousel: ways to scrobble, in order of relevance.
+# image: file name in assets/site/scenes, exported at @2x and @3x from the Website page in AirScrobble.sketch.
+# alt: what the illustration shows, for screen readers.
 
 scenes:
-  - title: The café playlist.
-    text: Hold up your phone. It's on your profile before the next song.
+  - title: Songs around you
+    text: Tap to identify what’s playing nearby. One more tap and it’s on your Last.fm.
     color: orange
-    art: Café counter, speaker on the shelf
-  - title: Whatever's in your AirPods.
-    text: Apple Music, YouTube, any app. If it plays, it counts.
+    image: around
+    alt: Two iPhones running AirScrobble, one listening for music and one showing a matched song marked Scrobbled
+  - title: Any app on your iPhone
+    text: AirScrobble hears what’s playing on your iPhone too, so you can scrobble songs and videos from any app.
     color: blue
-    art: Commuter on a train, AirPods in
-  - title: That video from last summer.
-    text: Pick it from Photos and get the song back.
-    color: yellow
-    art: Phone camera roll, beach video
-  - title: A record, start to finish.
-    text: Match one track and scrobble the whole album.
-    color: green
-    art: Turntable with sleeve propped up
-  - title: The entire party.
-    text: Leave it listening. Every song lands, all night.
+    image: any-app
+    alt: iPhone Duo with a YouTube music video on one side and AirScrobble scrobbling the same song on the other
+  - title: Continuous Listening
+    text: It listens non-stop and scrobbles every song it identifies, even while your iPhone is locked or you’re using other apps.
     color: pink
-    art: Living room party, phone on the table
-  - title: Or just ask Siri.
-    text: “Add this song to AirScrobble.”
+    image: continuous
+    alt: iPhone on a stand showing the Lock Screen with a Scrobbled notification from AirScrobble
+  - title: Whole albums
+    text: Scrobble an entire album by matching just one track, with accurate timestamps worked out from where you are in it.
+    color: green
+    image: albums
+    alt: AirScrobble's album screen listing the tracks to scrobble, next to the album's CD case
+  - title: Widgets and controls
+    text: Scrobble a single song or start Continuous Listening from the Home Screen, Lock Screen, Control Center or Action Button.
+    color: yellow
+    image: widgets
+    alt: AirScrobble's Home Screen widget and its Identify a Song and Continuous Listening controls
+  - title: Siri
+    text: Ask Siri to scrobble a song with AirScrobble, whether it’s on your screen, shared with you or playing right now.
     color: sky
-    art: Siri glow over a music video
+    image: siri
+    alt: Siri asking to scrobble a song to Last.fm with AirScrobble, with Cancel and Scrobble buttons
+  - title: Shortcuts
+    text: Bring features from AirScrobble and Last.fm’s API into your automations with the 40+ actions in the Shortcuts app.
+    color: violet
+    image: shortcuts
+    alt: A shortcut on iPhone Duo built from AirScrobble actions, next to the list of AirScrobble actions
