@@ -30,6 +30,6 @@
 - group: Privacy and help
   questions:
     - q: Does AirScrobble keep my recordings?
-      a: No. AirScrobble only listens to identify the song and doesn't save or share what it hears. Your matches stay on your device, and in your iCloud if you turn on iCloud Sync. Read the [Privacy Policy](/privacypolicy/) for details.
+      a: "No. To identify a song, Apple's ShazamKit turns a few seconds of sound into a fingerprint on your device, and only that fingerprint is sent to Apple. Apple says it can't be turned back into audio. AirScrobble keeps only the songs it identifies, in your History and in your Shazam history, which you can turn off in Settings. [Learn how Apple handles Shazam requests](https://www.apple.com/legal/privacy/data/en/music-recognition/)."
     - q: How do I get help or suggest a feature?
       a: Write to [support@airscrobble.com](mailto:support@airscrobble.com). AirScrobble is made by one developer, who reads every message.
