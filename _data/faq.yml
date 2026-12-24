@@ -1,28 +1,35 @@
 - group: Basics
   questions:
     - q: What does AirScrobble do?
-      a: It recognises the music you hear and scrobbles it to Last.fm.
+      a: AirScrobble identifies the music you're listening to with Shazam and scrobbles it to your Last.fm profile. It's made for music that doesn't get scrobbled on its own, like what's playing at a party, in a café or in a store, a record on your turntable, or a song or video playing in another app on your iPhone.
     - q: Is it free?
-      a: Yes. Matching and scrobbling are free. AirScrobble+ adds extras like Album Scrobbling.
+      a: Yes. Identifying songs, scrobbling them and the Shortcuts actions are all free. **AirScrobble+** adds Continuous Listening, Album Scrobble, Visual Album Scrobble and your full history. It's available monthly, yearly or as a one-time Lifetime purchase.
     - q: Do I need a Last.fm account?
-      a: Only to scrobble. Recognising songs works without one.
-    - q: Which devices?
-      a: iPhone and iPad, including iPhone Duo.
+      a: You can identify songs without one. Sign in with a free [Last.fm](https://www.last.fm) account in Settings when you want to scrobble, show songs as Now Playing on your profile or use the Last.fm actions in Shortcuts.
+    - q: Which devices does it work on?
+      a: AirScrobble works on iPhone and iPad with iOS 17.4 or later, including iPhone Duo. Scrobbling with Siri needs iOS 27 with Apple Intelligence, and Visual Album Scrobble needs iOS 26 with Apple Intelligence.
 
 - group: Listening
   questions:
-    - q: Can it hear music on my iPhone?
-      a: Yes, from any app, even through AirPods.
-    - q: Can it keep listening?
-      a: Turn on Continuous Listening and it scrobbles every new song, even in the background.
+    - q: Can it identify music playing on my iPhone?
+      a: Yes. Besides the music around you, AirScrobble can hear what's playing on your iPhone, so you can scrobble songs from music apps, videos and social media.
+    - q: What is Continuous Listening?
+      a: Instead of identifying one song at a time, Continuous Listening keeps listening and identifies every song that plays, even while your iPhone is locked or you're using other apps. Turn on **Auto Scrobble** and each one goes to your Last.fm too. You can follow along in a Live Activity, and start or stop it from Control Center, the Lock Screen or the Action Button. It's part of AirScrobble+ and uses your microphone.
     - q: Can I scrobble a whole album?
-      a: Match one track, then tap Scrobble Album.
-    - q: How do I avoid wrong scrobbles?
-      a: Set an Auto Scrobble delay, or block songs and artists.
+      a: With AirScrobble+, identify any song on the album and tap **Scrobble Album**. Pick the tracks you listened to, and AirScrobble works out each timestamp from the song it matched and where you were in it, so your Last.fm shows the album in the right order. You can adjust the times before scrobbling if you want to.
+
+- group: Scrobbling
+  questions:
+    - q: Does it scrobble automatically?
+      a: By default, AirScrobble asks before scrobbling a song you identify. Turn on **Auto Scrobble** in Settings to scrobble every match after a delay you choose: 10, 30 or 60 seconds. This also applies to songs found with Continuous Listening.
+    - q: How do I keep wrong songs out of my Last.fm?
+      a: Add songs or artists to the **Block List** and AirScrobble will skip them, both for single matches and in Continuous Listening. You can also use the metadata filters to remove things like featured artists or “Remastered” from titles before they're sent to Last.fm.
+    - q: Where are my matches saved?
+      a: Every song you identify is saved in History, so you can come back to it and scrobble it later. Turn on iCloud Sync in Settings to keep your History on all your devices. AirScrobble+ unlocks your full history.
 
 - group: Privacy and help
   questions:
-    - q: Are recordings kept?
-      a: No. Nothing is stored or shared. See the [Privacy Policy](/privacypolicy/).
-    - q: How do I get help?
-      a: Email [support@airscrobble.com](mailto:support@airscrobble.com).
+    - q: Does AirScrobble keep my recordings?
+      a: No. AirScrobble only listens to identify the song and doesn't save or share what it hears. Your matches stay on your device, and in your iCloud if you turn on iCloud Sync. Read the [Privacy Policy](/privacypolicy/) for details.
+    - q: How do I get help or suggest a feature?
+      a: Write to [support@airscrobble.com](mailto:support@airscrobble.com). AirScrobble is made by one developer, who reads every message.
