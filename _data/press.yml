@@ -13,9 +13,7 @@ links:
   - label: App Store
     url: https://apps.apple.com/us/app/airscrobble/id1618366994
   - label: X
-    url: https://x.com/tommycadle
-  - label: GitHub
-    url: https://github.com/tfmart
+    url: https://x.com/airscrobble
 
 screenshots:
   - device: iPhone
