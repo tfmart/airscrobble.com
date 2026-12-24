@@ -246,22 +246,23 @@ h1, h2, h3 {
   animation: float 8s var(--ease) infinite alternate;
 }
 
-.object--vinyl   { left: -2%; top: 29%; width: 17%; animation-delay: -1s; }
-.object--airpods { left: 3%;  top: 70%; width: 13%; animation-delay: -4s; }
-.object--coffee  { left: 80%; top: -5%; width: 16%; animation-delay: -2s; }
-.object--radio   { left: 87%; top: 46%; width: 16%; animation-delay: -5s; }
-.object--video   { left: 2%;  top: -4%; width: 13%; animation-delay: -6s; }
-.object--siri    { left: 43%; top: 84%; width: 9%;  animation-delay: -3.5s; }
+.object--stereo { left: 85%;  top: 34%;  width: 18%; animation-delay: -5s; }
+.object--disco { left: 81%;  top: -9%;  width: 15%; animation-delay: -2s; }
+.object--dumbbell { left: 87%;  top: 76%;  width: 15%; animation-delay: -1.5s; }
+.object--siri { left: 37.5%; top: 79%; width: 19%; animation-delay: -3.5s; filter: none; /* its shadow is in the image */ }
+.object--tv { left: 18%;  top: 84%;  width: 15%; animation-delay: -2.5s; }
+.object--vinyl { left: -3%;  top: 30%;  width: 16%; animation-delay: -1s; }
+.object--music { left: 2%;   top: -4%;  width: 13%; animation-delay: -6s; }
 
 @media (max-width: 720px) {
   .stage { aspect-ratio: 1040 / 760; margin-bottom: 32px; }
   .stage__ipad { left: 4%; width: 74%; }
   .stage__iphone { left: 58%; width: 42%; top: 24%; }
-  .object--airpods, .object--siri { display: none; }
-  .object--vinyl { left: -1%; top: 80%; width: 21%; }
-  .object--coffee { left: 80%; top: -3%; width: 20%; }
-  .object--radio { left: 83%; top: 74%; width: 19%; }
-  .object--video { left: -3%; top: -10%; width: 17%; }
+  .object--siri, .object--tv, .object--dumbbell { display: none; }
+  .object--disco { left: 82%; top: -8%; width: 18%; }
+  .object--stereo { left: 80%; top: 78%; width: 22%; }
+  .object--vinyl { left: -1%; top: 80%; width: 20%; }
+  .object--music { left: -3%; top: -10%; width: 17%; }
 }
 
 /* Story gallery: horizontal scroll-snap, like Apple's and Shazam's */
