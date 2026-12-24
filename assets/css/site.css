@@ -626,16 +626,6 @@ h1, h2, h3 {
 .tile figcaption { display: flex; justify-content: space-between; font-weight: 700; }
 @media (max-width: 640px) { .tile__art--icon { height: 180px; } .tile__art--icon img { width: 108px; height: 108px; } }
 
-/* Logos */
-.logos { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.logo { display: flex; flex-direction: column; gap: 10px; }
-.logo__art { display: grid; place-items: center; height: 180px; border-radius: 22px; background: var(--paper-2); }
-.logo__art--reversed { background: linear-gradient(180deg, #c1281b, #ee6f64); color: #fff; }
-.wordmark { display: inline-flex; align-items: center; gap: 12px; font-family: "SF Compact Rounded Heavy", var(--font); font-size: 32px; font-weight: 800; letter-spacing: -0.01em; }
-.wordmark img { width: 48px; height: 48px; border-radius: 11px; }
-.logo figcaption { display: flex; justify-content: space-between; font-weight: 700; }
-@media (max-width: 640px) { .logos { grid-template-columns: 1fr; } }
-
 /* Guides */
 .prose-lite p, .prose-lite li { color: #3d3833; line-height: 1.55; }
 .prose-lite ul, .prose-lite ol { margin: 8px 0 24px; padding-left: 1.2em; }
