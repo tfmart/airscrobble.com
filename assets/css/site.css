@@ -151,7 +151,7 @@ h1, h2, h3 {
 .hero {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
+  overflow-x: clip;
   margin-top: -52px;
   padding: calc(52px + clamp(56px, 8vw, 96px)) var(--gutter) clamp(48px, 6vw, 80px);
   text-align: center;
@@ -242,7 +242,9 @@ h1, h2, h3 {
 .object--music { left: 2%;   top: -4%;  width: 13%; --enter-delay: 380ms; --float-delay: -6s; }
 
 @media (max-width: 720px) {
-  .stage { aspect-ratio: 1040 / 760; margin-bottom: 32px; }
+  .hero { padding-bottom: 32px; }
+  .stage { aspect-ratio: 1040 / 760; margin-bottom: 16px; }
+  .story { padding-top: 24px; }
   .stage__ipad { left: 4%; width: 74%; }
   .stage__iphone { left: 58%; width: 42%; top: 24%; }
   .object--siri, .object--tv, .object--dumbbell { display: none; }
@@ -305,6 +307,7 @@ h1, h2, h3 {
 .scene p { margin-top: 8px; font-size: 16px; font-weight: 600; line-height: 1.35; opacity: 0.72; }
 .scene__copy { min-height: 104px; margin-bottom: 24px; }
 .scene__art { display: block; flex: none; width: calc(100% + 56px); max-width: none; height: auto; margin: auto -28px 0; }
+@media (max-width: 720px) { .scene { width: min(380px, calc(100vw - 60px)); } }
 
 .scene--orange { background: var(--orange); }
 .scene--blue { background: var(--blue); color: #fff; }
