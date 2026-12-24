@@ -18,8 +18,7 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
       <a href="#contact">Contact</a>
       <a href="#about">About</a>
       <a href="#screenshots">Screenshots</a>
-      <a href="#images">Icon and images</a>
-      <a href="#logos">Logos</a>
+      <a href="#logos">Icon and logos</a>
     </nav>
   </header>
 
@@ -92,8 +91,8 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     {% endfor %}
   </section>
 
-  <section class="sheet" id="images">
-    <h2>Icon and images</h2>
+  <section class="sheet" id="logos">
+    <h2>Icon and logos</h2>
     <div class="tiles">
       <figure class="tile">
         <div class="tile__art tile__art--icon"><img src="{{ '/assets/press/icon.png' | relative_url }}" alt="AirScrobble app icon" width="512" height="512"></div>
@@ -103,23 +102,7 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
         <div class="tile__art tile__art--icon tile__art--dark"><img src="{{ '/assets/press/icon-dark.png' | relative_url }}" alt="AirScrobble app icon, dark" width="512" height="512"></div>
         <figcaption>Dark icon<a class="dl" href="{{ '/assets/press/icon-dark.png' | relative_url }}" download>PNG</a></figcaption>
       </figure>
-      <figure class="tile">
-        {% include art.html kind="Image" label="Icon, square corners" %}
-        <figcaption>Square icon<a class="dl" href="#">PNG</a></figcaption>
-      </figure>
-      <figure class="tile tile--wide">
-        {% include art.html kind="Photo" label="Lifestyle: scrobbling at a record store" %}
-        <figcaption>Lifestyle<a class="dl" href="#">JPG</a></figcaption>
-      </figure>
-      <figure class="tile">
-        {% include art.html kind="3D render" label="Hero objects" %}
-        <figcaption>3D renders<a class="dl" href="#">PNG</a></figcaption>
-      </figure>
     </div>
-  </section>
-
-  <section class="sheet" id="logos">
-    <h2>Logos</h2>
     <div class="logos">
       <figure class="logo">
         <div class="logo__art"><span class="wordmark"><img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="">AirScrobble</span></div>
