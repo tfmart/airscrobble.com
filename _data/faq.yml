@@ -21,7 +21,7 @@
 - group: Scrobbling
   questions:
     - q: Does it scrobble automatically?
-      a: By default, AirScrobble asks before scrobbling a song you identify. Turn on **Auto Scrobble** in Settings to scrobble every match after a delay you choose: 10, 30 or 60 seconds. This also applies to songs found with Continuous Listening.
+      a: By default, AirScrobble asks before scrobbling a song you identify. Turn on **Auto Scrobble** in Settings to scrobble every match after a delay of 10, 30 or 60 seconds. This also applies to songs found with Continuous Listening.
     - q: How do I keep wrong songs out of my Last.fm?
       a: Add songs or artists to the **Block List** and AirScrobble will skip them, both for single matches and in Continuous Listening. You can also use the metadata filters to remove things like featured artists or “Remastered” from titles before they're sent to Last.fm.
     - q: Where are my matches saved?
