@@ -58,3 +58,50 @@ features:
   - title: History on all your devices
     text: Every song you identify is saved, so you can come back and scrobble it later.
     image: plain-iphone-02
+
+# Review guide. Feature and control names match the app.
+review:
+  before:
+    - Sign in with a free Last.fm account in Settings to scrobble.
+    - Works on iPhone and iPad with iOS 17.4 or later.
+  steps:
+    - title: Identify a song
+      text: Play music nearby and tap the mic. Tap Scrobble to send the match to Last.fm, or turn on Auto Scrobble in Settings to skip the tap.
+    - title: Scrobble from any app
+      text: Play a music video in another app, even through AirPods, and identify it the same way.
+    - title: Continuous Listening
+      text: Start it and lock your iPhone. Every song it identifies shows up in a Live Activity on the Lock Screen, and Auto Scrobble sends each one to Last.fm.
+      plus: true
+    - title: Scrobble a whole album
+      text: Identify one song from an album and tap Scrobble Album. Pick the tracks you listened to and check the timestamps AirScrobble worked out.
+      plus: true
+    - title: Find an album by its cover
+      text: Point Visual Intelligence at an album cover, tap Search and choose AirScrobble. Needs iOS 26 and Apple Intelligence.
+      plus: true
+    - title: Ask Siri
+      text: While a music video plays, say “Add this song to AirScrobble”. Siri shows the song before scrobbling it. Needs iOS 27 and Apple Intelligence.
+    - title: Controls and widgets
+      text: Add the Identify a Song control to Control Center, the Lock Screen or the Action Button, and the widget to your Home Screen.
+    - title: Shortcuts
+      text: Open the Shortcuts app to find more than 40 actions for AirScrobble and Last.fm.
+
+# Quotes: verbatim only, from public sources.
+quotes:
+  featured:
+    text: One of the best ways to scrobble on the iPhone and iPad is with AirScrobble, which has grown into a terrific all-around Last.fm utility.
+    source: John Voorhees, MacStories
+    url: https://www.macstories.net/reviews/airscrobble-greatly-expands-its-utility-with-headphone-compatibility-live-activity-support-and-app-shortcuts/
+  more:
+    - text: This app is so amazing, for ages I have dreamed of having a scrobbling app that could work while I’m driving.
+      source: App Store review, United Kingdom
+    - text: This app has made scrobbling my vinyl listening a breeze.
+      source: App Store review, United States
+    - text: Best app I’ve found for scrobbling radio tracks
+      source: r/lastfm
+    - text: Collect songs like Pokémon’s while walking around.
+      source: App Store review, Germany
+coverage:
+  - label: MacStories
+    url: https://www.macstories.net/reviews/airscrobble-greatly-expands-its-utility-with-headphone-compatibility-live-activity-support-and-app-shortcuts/
+  - label: How-To Geek
+    url: https://www.howtogeek.com/i-make-apple-music-better-with-these-7-third-party-apps/

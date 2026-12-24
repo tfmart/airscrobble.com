@@ -12,11 +12,11 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     <p class="page__lede">Everything you need to cover AirScrobble.</p>
     <div class="press__actions">
       <a class="appstore" href="{{ press.kit | relative_url }}" download>Download everything ({{ press.kit_size }})</a>
-      <a class="ghost" href="mailto:{{ press.contact.email }}?subject=AirScrobble%20review%20access">Request review access</a>
     </div>
     <nav class="press__toc" aria-label="On this page">
       <a href="#contact">Contact</a>
       <a href="#about">About</a>
+      <a href="#review">Review guide</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#logos">Icon and logos</a>
     </nav>
@@ -39,8 +39,8 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
 
   <section class="sheet prose-lite" id="about">
     <h2>About AirScrobble</h2>
-    <p class="guide__lede">AirScrobble scrobbles the music you hear in real life to Last.fm.</p>
-    <p class="guide__story">Last.fm only knows what you stream. AirScrobble fills in the rest of the day: the café playlist, the song in someone’s video, the record on the turntable, the whole party. It uses Shazam to recognize songs wherever they play and logs them to your profile.</p>
+    <p class="guide__lede">AirScrobble identifies the music playing around you with Shazam and scrobbles it to Last.fm.</p>
+    <p class="guide__story">Last.fm builds a profile of everything you listen to from scrobbles, which streaming services and music apps send as songs play. Music from anywhere else never reaches it: a record on the turntable, the radio in the car, a DJ set, the café playlist or a song in someone’s video. AirScrobble hears those songs, identifies them with Shazam and scrobbles them, one at a time or continuously in the background.</p>
 
     <div class="features">
       {% for f in press.features %}
@@ -51,24 +51,46 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
       {% endfor %}
     </div>
 
+    <h3 class="quotes__title">What people say</h3>
+    <figure class="quote quote--featured">
+      <blockquote>“{{ press.quotes.featured.text }}”</blockquote>
+      <figcaption><a href="{{ press.quotes.featured.url }}">{{ press.quotes.featured.source }}</a></figcaption>
+    </figure>
+    <div class="quotes">
+      {% for q in press.quotes.more %}
+      <figure class="quote">
+        <blockquote>“{{ q.text }}”</blockquote>
+        <figcaption>{{ q.source }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="coverage">Coverage: {% for c in press.coverage %}<a href="{{ c.url }}">{{ c.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  </section>
+
+  <section class="sheet prose-lite" id="review">
+    <h2>Review guide</h2>
     <div class="guide__cols">
       <div>
-        <h3>Try it in a review</h3>
-        <ol>
-          <li>Play a song nearby and tap the mic.</li>
-          <li>Turn on Continuous Listening and lock the phone.</li>
-          <li>Match a song from an album, then tap Scrobble Album.</li>
-        </ol>
+        <h3>Before you start</h3>
+        <ul>
+          {% for item in press.review.before %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+      </div>
+      <div>
         <h3>Pricing</h3>
         <p>Free, with AirScrobble+ at $0.99 a month, $7.49 a year, or $24.99 once.</p>
         <p><a href="{{ '/faq/' | relative_url }}">Read the FAQ</a></p>
       </div>
-      <div>
-        <h3>What people say</h3>
-        <blockquote>“AirScrobble is immediately ready for use again.”<cite>Alex Olma, iPhoneBlog.de</cite></blockquote>
-        <blockquote>“It let me convert my old mixtapes into Apple Music playlists.”<cite>App Store review</cite></blockquote>
-      </div>
     </div>
+    <h3 class="steps__title">Things to try</h3>
+    <ol class="steps">
+      {% for step in press.review.steps %}
+      <li class="step">
+        <strong>{{ step.title }}{% if step.plus %} <span class="step__plus">AirScrobble+</span>{% endif %}</strong>
+        <p>{{ step.text }}</p>
+      </li>
+      {% endfor %}
+    </ol>
   </section>
 
   <section class="sheet" id="screenshots">
