@@ -62,6 +62,7 @@ a { color: inherit; text-decoration: none; }
 h1, h2, h3, p, figure, ul, ol, dl, dd { margin: 0; }
 ul { padding: 0; list-style: none; }
 button { font: inherit; color: inherit; }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
 
 h1, h2, h3 {
   font-weight: 700;
@@ -104,15 +105,15 @@ h1, h2, h3 {
 
 .nav__links { display: flex; gap: 24px; margin-left: auto; font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .nav__links a { transition: color 160ms var(--ease); }
-.nav__links a:hover, .nav__links a[aria-current] { color: var(--ink); }
+.nav__links a[aria-current] { color: var(--ink); }
 
 .nav__cta {
   padding: 6px 14px; border-radius: 980px;
   background: var(--coral); color: #fff;
   font-size: 13px; font-weight: 700;
-  transition: transform 160ms var(--ease-out);
+  transition: transform 160ms var(--ease-out), background-color 160ms var(--ease);
 }
-.nav__cta:active { transform: scale(0.96); }
+.nav__cta:active { transform: scale(0.97); }
 
 @media (max-width: 720px) {
   .nav__links { gap: 16px; }
@@ -132,8 +133,7 @@ h1, h2, h3 {
   transition: transform 160ms var(--ease-out), background-color 160ms var(--ease);
 }
 .appstore svg { width: 17px; height: 20px; margin-top: -3px; }
-.appstore:hover, .button:hover { background: #f45f4f; }
-.appstore:active, .button:active { transform: scale(0.97); }
+.appstore:active { transform: scale(0.97); }
 
 /* Motion: one entrance on load, then a slow float. The entrance uses the
    translate and scale properties so it composes with float's transform. */
@@ -272,8 +272,7 @@ h1, h2, h3 {
   transition: transform 160ms var(--ease-out), background-color 160ms var(--ease), opacity 200ms var(--ease);
 }
 .paddle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.paddle:hover { background: #ebe6e1; }
-.paddle:active { transform: scale(0.94); }
+.paddle:active { transform: scale(0.97); }
 .paddle:disabled { opacity: 0.35; cursor: default; }
 @media (hover: none), (max-width: 720px) { .paddles { display: none; } }
 
@@ -336,7 +335,6 @@ h1, h2, h3 {
 .footer__made { color: var(--ink-3); }
 .footer__links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .footer__links a { transition: color 160ms var(--ease); }
-.footer__links a:hover { color: var(--ink); }
 
 /* Pages */
 
@@ -371,7 +369,6 @@ h1, h2, h3 {
 .prose strong { color: var(--ink); font-weight: 700; }
 .prose em { color: var(--ink-3); font-style: normal; }
 .prose a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(240, 75, 58, 0.5); text-underline-offset: 3px; transition: text-decoration-color 160ms var(--ease); }
-.prose a:hover { text-decoration-color: var(--coral); }
 .prose hr { margin: 48px 0; border: 0; border-top: 1px solid var(--line); }
 .prose img { display: inline-block; max-width: 100%; border-radius: 20px; }
 .prose p[align="center"] { margin: 24px 0 36px; }
@@ -399,6 +396,7 @@ h1, h2, h3 {
   transform: rotate(45deg) translate(-2px, -2px);
   transition: transform 200ms var(--ease-out);
 }
+.prose .changelog-release > summary:active { background: rgba(20, 18, 16, 0.04); border-radius: 16px; }
 .prose .changelog-release[open] > summary::after { transform: rotate(225deg) translate(-1px, -1px); }
 .prose .changelog-notes { padding: 0 20px 18px; font-size: 16px; }
 .prose .changelog-notes > :last-child { margin-bottom: 0; }
@@ -423,6 +421,7 @@ h1, h2, h3 {
     var(--paper-2);
   transition: transform 200ms var(--ease-out);
 }
+.faq summary:active { color: var(--ink-2); }
 .faq[open] summary::after { transform: rotate(45deg); }
 .faq__answer { padding: 0 44px 20px 0; font-size: 17px; }
 .faq__answer p { margin: 0; }
@@ -434,7 +433,7 @@ h1, h2, h3 {
   padding: 12px; margin: 0 -12px; border-radius: 24px;
   transition: background-color 200ms var(--ease);
 }
-.post-row:hover { background: var(--paper-2); }
+.post-row:active { background: var(--paper-2); }
 .post-row--text { grid-template-columns: 1fr; }
 .post-row__cover { width: 100%; border-radius: 16px; }
 .post-row time { color: var(--ink-3); font-size: 14px; font-weight: 600; }
@@ -494,16 +493,12 @@ h1, h2, h3 {
 .theme-red .appstore,
 .theme-red .button,
 .theme-red .skip { background: #fff; color: #c1281b; box-shadow: 0 10px 24px -10px rgba(80, 10, 4, 0.45); }
-.theme-red .appstore:hover,
-.theme-red .button:hover { background: #fff3f1; }
-.theme-red .prose .button { color: #c1281b; }
 
 .theme-red .hero::before,
 .theme-red .hero::after { display: none; }
 .theme-red .stage__ipad,
 .theme-red .stage__iphone { filter: drop-shadow(0 40px 50px rgba(80, 10, 4, 0.35)) drop-shadow(0 10px 16px rgba(80, 10, 4, 0.18)); }
 
-.theme-red .paddle:hover { background: rgba(255, 255, 255, 0.24); }
 
 /* Story cards keep their colours; pink and orange would melt into the red */
 .theme-red .scene { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 24px 40px -24px rgba(80, 10, 4, 0.5); }
@@ -515,7 +510,6 @@ h1, h2, h3 {
 
 .theme-red .prose { color: rgba(255, 255, 255, 0.88); }
 .theme-red .prose a { text-decoration-color: rgba(255, 255, 255, 0.5); }
-.theme-red .prose a:hover { text-decoration-color: #fff; }
 .theme-red .prose li::marker { color: #fff; }
 .theme-red .back { color: #fff; }
 .theme-red .faq summary::after {
@@ -549,7 +543,6 @@ h1, h2, h3 {
   box-shadow: 0 30px 60px -30px rgba(80, 10, 4, 0.45);
 }
 .theme-red .prose a { text-decoration-color: rgba(240, 75, 58, 0.5); }
-.theme-red .prose a:hover { text-decoration-color: var(--coral); }
 .theme-red .prose li::marker { color: var(--coral); }
 .theme-red .prose .faq summary::after {
   background:
@@ -560,7 +553,6 @@ h1, h2, h3 {
 .theme-red .prose .kit .art { background: var(--paper-2); }
 .theme-red .prose .button { background: var(--coral); color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 10px 24px -10px rgba(240, 75, 58, 0.6); }
 .theme-red .prose p[align="center"] img { box-shadow: none; }
-.theme-red .prose .post-row:hover { background: var(--paper-2); }
 
 /* ===== Press kit ===== */
 
@@ -578,7 +570,6 @@ h1, h2, h3 {
   color: var(--ink); font-size: 17px; font-weight: 700;
   transition: background-color 160ms var(--ease), transform 160ms var(--ease-out);
 }
-.ghost:hover { background: var(--paper-2); }
 .ghost:active { transform: scale(0.97); }
 .theme-red .ghost { box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55); }
 
@@ -587,9 +578,9 @@ h1, h2, h3 {
   padding: 7px 14px; border-radius: 980px;
   background: var(--paper-2); color: var(--ink);
   font-size: 14px; font-weight: 700;
-  transition: background-color 160ms var(--ease);
+  transition: background-color 160ms var(--ease), transform 160ms var(--ease-out);
 }
-.press__toc a:hover { background: rgba(255, 255, 255, 0.26); }
+.press__toc a:active, .quicklinks a:active { transform: scale(0.97); }
 
 .sheet {
   --ink: #141210; --ink-2: #6e6862; --ink-3: #a29b94; --paper-2: #f5f2ef; --line: rgba(20, 18, 16, 0.08);
@@ -606,7 +597,6 @@ h1, h2, h3 {
 
 .dl { color: var(--coral); font-size: 14px; font-weight: 700; }
 .dl::after { content: " ↓"; }
-.dl:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Contact */
 .sheet--split { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
@@ -618,9 +608,8 @@ h1, h2, h3 {
 .quicklinks a {
   display: inline-flex; gap: 6px; padding: 8px 14px; border-radius: 980px;
   background: var(--paper-2); font-size: 15px; font-weight: 700;
-  transition: background-color 160ms var(--ease);
+  transition: background-color 160ms var(--ease), transform 160ms var(--ease-out);
 }
-.quicklinks a:hover { background: #ebe6e1; }
 .quicklinks span { color: var(--ink-3); }
 @media (max-width: 640px) { .sheet--split { grid-template-columns: 1fr; gap: 24px; } }
 
@@ -704,3 +693,20 @@ h1, h2, h3 {
 .feature figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 12px; color: var(--ink-2); font-size: 15px; line-height: 1.4; }
 .feature strong { color: var(--ink); font-size: 16px; }
 @media (max-width: 760px) { .features { grid-template-columns: 1fr 1fr; } }
+
+/* Hover only where there is a pointer: on touch, a tapped button would keep its hover colour */
+@media (hover: hover) and (pointer: fine) {
+  .nav__links a:hover { color: var(--ink); }
+  .nav__cta:hover, .appstore:hover { background: #f45f4f; }
+  .theme-red .nav__cta:hover, .theme-red .appstore:hover { background: #fff3f1; }
+  .paddle:hover { background: #ebe6e1; }
+  .theme-red .paddle:hover { background: rgba(255, 255, 255, 0.24); }
+  .paddle:disabled:hover { background: var(--paper-2); }
+  .footer__links a:hover { color: var(--ink); }
+  .prose a:hover { text-decoration-color: var(--coral); }
+  .post-row:hover { background: var(--paper-2); }
+  .ghost:hover { background: var(--paper-2); }
+  .press__toc a:hover { background: rgba(255, 255, 255, 0.26); }
+  .quicklinks a:hover { background: #ebe6e1; }
+  .dl:hover { text-decoration: underline; text-underline-offset: 3px; }
+}
