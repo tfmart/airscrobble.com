@@ -27,6 +27,7 @@
   --ease: cubic-bezier(0.28, 0.11, 0.32, 1);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-float: cubic-bezier(0.37, 0, 0.63, 1);
 }
 
 @font-face {
@@ -88,7 +89,7 @@ h1, h2, h3 {
   background: rgba(255, 255, 255, 0.72);
   -webkit-backdrop-filter: saturate(1.8) blur(20px);
   backdrop-filter: saturate(1.8) blur(20px);
-  transition: box-shadow 240ms var(--ease);
+  transition: box-shadow 240ms var(--ease), background-color 240ms var(--ease);
 }
 .nav.is-scrolled { box-shadow: 0 1px 0 var(--line); }
 
@@ -134,10 +135,16 @@ h1, h2, h3 {
 .appstore:hover, .button:hover { background: #f45f4f; }
 .appstore:active, .button:active { transform: scale(0.97); }
 
+/* Motion: one entrance on load, then a slow float. The entrance uses the
+   translate and scale properties so it composes with float's transform. */
 @keyframes float {
   from { transform: translateY(0); }
   to { transform: translateY(-12px); }
 }
+@keyframes rise { from { opacity: 0; translate: 0 var(--rise, 12px); } }
+@keyframes pop { from { opacity: 0; scale: 0.9; } }
+@keyframes reveal { from { opacity: 0; translate: 0 -4px; } }
+@keyframes fade { from { opacity: 0; } }
 
 /* Hero */
 
@@ -165,6 +172,9 @@ h1, h2, h3 {
 }
 
 .hero__copy { display: flex; flex-direction: column; align-items: center; }
+.hero__copy > * { animation: rise 600ms var(--ease-out) backwards; }
+.hero__copy > :nth-child(2) { animation-delay: 70ms; }
+.hero__copy > :nth-child(3) { animation-delay: 130ms; }
 
 .hero h1 {
   font-family: "SF Compact Rounded Heavy", var(--font);
@@ -201,28 +211,35 @@ h1, h2, h3 {
 }
 
 .stage__ipad, .stage__iphone {
+  --rise: 40px;
   position: absolute;
   filter: drop-shadow(0 40px 50px rgba(20, 18, 16, 0.18)) drop-shadow(0 10px 16px rgba(20, 18, 16, 0.08));
-  animation: float 7s var(--ease) infinite alternate;
+  will-change: transform;
+  animation:
+    rise 900ms var(--ease-out) var(--enter-delay) backwards,
+    float var(--float-duration, 7s) var(--ease-float) var(--float-delay, 0s) infinite alternate;
 }
 
-.stage__ipad { left: 16%; top: 2%; width: 58%; }
-.stage__iphone { left: 58%; top: 24%; width: 32%; animation-delay: -3s; animation-duration: 6s; }
+.stage__ipad { left: 16%; top: 2%; width: 58%; --enter-delay: 180ms; }
+.stage__iphone { left: 58%; top: 24%; width: 32%; --enter-delay: 260ms; --float-delay: -3s; --float-duration: 6s; }
 
 /* 3D objects: where the music comes from. Rendered by _tools/hero-objects.py */
 .object {
   position: absolute;
   filter: drop-shadow(0 22px 22px rgba(80, 10, 4, 0.32));
-  animation: float 8s var(--ease) infinite alternate;
+  will-change: transform;
+  animation:
+    pop 700ms var(--ease-out) var(--enter-delay) backwards,
+    float 8s var(--ease-float) var(--float-delay) infinite alternate;
 }
 
-.object--stereo { left: 85%;  top: 34%;  width: 18%; animation-delay: -5s; }
-.object--disco { left: 81%;  top: -9%;  width: 15%; animation-delay: -2s; }
-.object--dumbbell { left: 87%;  top: 76%;  width: 15%; animation-delay: -1.5s; }
-.object--siri { left: 37.5%; top: 79%; width: 19%; animation-delay: -3.5s; filter: none; /* its shadow is in the image */ }
-.object--tv { left: 18%;  top: 84%;  width: 15%; animation-delay: -2.5s; }
-.object--vinyl { left: -3%;  top: 30%;  width: 16%; animation-delay: -1s; }
-.object--music { left: 2%;   top: -4%;  width: 13%; animation-delay: -6s; }
+.object--stereo { left: 85%;  top: 34%;  width: 18%; --enter-delay: 420ms; --float-delay: -5s; }
+.object--disco { left: 81%;  top: -9%;  width: 15%; --enter-delay: 360ms; --float-delay: -2s; }
+.object--dumbbell { left: 87%;  top: 76%;  width: 15%; --enter-delay: 540ms; --float-delay: -1.5s; }
+.object--siri { left: 37.5%; top: 79%; width: 19%; --enter-delay: 480ms; --float-delay: -3.5s; filter: none; /* its shadow is in the image */ }
+.object--tv { left: 18%;  top: 84%;  width: 15%; --enter-delay: 600ms; --float-delay: -2.5s; }
+.object--vinyl { left: -3%;  top: 30%;  width: 16%; --enter-delay: 450ms; --float-delay: -1s; }
+.object--music { left: 2%;   top: -4%;  width: 13%; --enter-delay: 380ms; --float-delay: -6s; }
 
 @media (max-width: 720px) {
   .stage { aspect-ratio: 1040 / 760; margin-bottom: 32px; }
@@ -385,6 +402,8 @@ h1, h2, h3 {
 .prose .changelog-release[open] > summary::after { transform: rotate(225deg) translate(-1px, -1px); }
 .prose .changelog-notes { padding: 0 20px 18px; font-size: 16px; }
 .prose .changelog-notes > :last-child { margin-bottom: 0; }
+.prose .changelog-release[open] > .changelog-notes,
+.faq[open] .faq__answer { animation: reveal 200ms var(--ease-out); }
 
 /* FAQ */
 .faq-group + .faq-group { margin-top: 48px; }
@@ -402,7 +421,7 @@ h1, h2, h3 {
     linear-gradient(var(--ink), var(--ink)) center / 10px 2px no-repeat,
     linear-gradient(var(--ink), var(--ink)) center / 2px 10px no-repeat,
     var(--paper-2);
-  transition: transform 240ms var(--ease-spring);
+  transition: transform 200ms var(--ease-out);
 }
 .faq[open] summary::after { transform: rotate(45deg); }
 .faq__answer { padding: 0 44px 20px 0; font-size: 17px; }
@@ -441,8 +460,13 @@ h1, h2, h3 {
 .prose .button { color: #fff; text-decoration: none; align-self: flex-start; }
 @media (max-width: 620px) { .kit { grid-template-columns: 1fr; } }
 
+/* Reduced motion: no movement, keep the fades */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+  .hero__copy > *,
+  .prose .changelog-release[open] > .changelog-notes,
+  .faq[open] .faq__answer { animation-name: fade; }
+  .stage__ipad, .stage__iphone, .object { animation: fade 400ms ease var(--enter-delay) backwards; }
+  .faq summary::after, .prose .changelog-release > summary::after { transition: none; }
 }
 
 /* ===== Red theme: the App Store screenshots' gradient across the whole site =====

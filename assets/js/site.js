@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var gallery = document.querySelector("[data-gallery]");
   if (!gallery) return;
   var paddles = document.querySelectorAll(".paddle");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   var update = function () {
     var max = gallery.scrollWidth - gallery.clientWidth - 2;
     paddles[0].disabled = gallery.scrollLeft <= 2;
@@ -20,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
     p.addEventListener("click", function () {
       var card = gallery.querySelector(".scene");
       var step = card ? card.getBoundingClientRect().width + 20 : 400;
-      gallery.scrollBy({ left: step * Number(p.dataset.dir), behavior: "smooth" });
+      gallery.scrollBy({ left: step * Number(p.dataset.dir), behavior: reduceMotion.matches ? "auto" : "smooth" });
     });
   });
   gallery.addEventListener("scroll", update, { passive: true });
