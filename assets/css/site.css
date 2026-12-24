@@ -647,8 +647,7 @@ h1, h2, h3 {
 .shots + .shots { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--line); }
 .shots h3 { margin-bottom: 8px; font-size: 20px; }
 .shots__set { margin-top: 18px; }
-.shots__bar { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
-.shots__bar p { color: var(--ink-2); font-weight: 700; }
+.shots__name { margin-bottom: 10px; color: var(--ink-2); font-weight: 700; }
 .shots__row { display: flex; gap: 12px; overflow-x: auto; padding: 4px 4px 12px; margin: 0 -4px; scrollbar-width: none; }
 .shots__row::-webkit-scrollbar { display: none; }
 .shots__row img { flex: none; height: 300px; width: auto; border-radius: 16px; background: var(--paper-2); }
@@ -686,7 +685,6 @@ h1, h2, h3 {
 .wordmark { display: inline-flex; align-items: center; gap: 12px; font-family: "SF Compact Rounded Heavy", var(--font); font-size: 32px; font-weight: 800; letter-spacing: -0.01em; }
 .wordmark img { width: 48px; height: 48px; border-radius: 11px; }
 .logo figcaption { display: flex; justify-content: space-between; font-weight: 700; }
-.logo figcaption span { display: flex; gap: 14px; }
 @media (max-width: 640px) { .logos { grid-template-columns: 1fr; } }
 
 /* Guides */

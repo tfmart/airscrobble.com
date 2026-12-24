@@ -1,7 +1,7 @@
-# Press kit content. Download links point at the full press kit until
-# per-group archives exist; swap each `download` for its own zip later.
+# Press kit content. size: pixel width and height of every image in a set.
 
 kit: /assets/presskit/AirScrobble%20Press%20Kit.zip
+kit_size: 75 MB
 contact:
   name: Tomás Martins
   role: Designer & Developer
@@ -22,23 +22,29 @@ screenshots:
     sets:
       - name: App Store
         shape: phone
+        size: [360, 779]
         images: [appstore-iphone-01, appstore-iphone-02, appstore-iphone-03, appstore-iphone-04]
       - name: In device
         shape: phone-framed
+        size: [320, 655]
         images: [device-iphone-01, device-iphone-02, device-iphone-03, device-iphone-04]
       - name: Plain
         shape: phone
+        size: [300, 653]
         images: [plain-iphone-01, plain-iphone-02, plain-iphone-03, plain-iphone-04]
   - device: iPad
     sets:
       - name: App Store
         shape: tablet
+        size: [640, 480]
         images: [appstore-ipad-01, appstore-ipad-02, appstore-ipad-03]
       - name: In device
         shape: tablet-framed
+        size: [640, 456]
         images: [device-ipad-01, device-ipad-02, device-ipad-03]
       - name: Plain
         shape: tablet
+        size: [640, 442]
         images: [plain-ipad-01, plain-ipad-02, plain-ipad-03]
 
 features:

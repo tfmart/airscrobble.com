@@ -11,7 +11,7 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     <h1 class="page__title">Press Kit</h1>
     <p class="page__lede">Everything you need to cover AirScrobble.</p>
     <div class="press__actions">
-      <a class="appstore" href="{{ press.kit | relative_url }}" download>Download everything</a>
+      <a class="appstore" href="{{ press.kit | relative_url }}" download>Download everything ({{ press.kit_size }})</a>
       <a class="ghost" href="mailto:{{ press.contact.email }}?subject=AirScrobble%20review%20access">Request review access</a>
     </div>
     <nav class="press__toc" aria-label="On this page">
@@ -45,7 +45,7 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     <div class="features">
       {% for f in press.features %}
       <figure class="feature">
-        <img src="{{ '/assets/press/' | append: f.image | append: '.webp' | relative_url }}" alt="" loading="lazy">
+        <img src="{{ '/assets/press/' | append: f.image | append: '.webp' | relative_url }}" width="300" height="653" alt="" loading="lazy">
         <figcaption><strong>{{ f.title }}</strong>{{ f.text }}</figcaption>
       </figure>
       {% endfor %}
@@ -78,12 +78,9 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
       <h3>{{ group.device }}</h3>
       {% for set in group.sets %}
       <div class="shots__set">
-        <div class="shots__bar">
-          <p>{{ set.name }}</p>
-          <a class="dl" href="{{ press.kit | relative_url }}" download>Download</a>
-        </div>
+        <p class="shots__name">{{ set.name }}</p>
         <div class="shots__row shots__row--{{ set.shape }}">
-          {% for img in set.images %}<img src="{{ '/assets/press/' | append: img | append: '.webp' | relative_url }}" alt="" loading="lazy">{% endfor %}
+          {% for img in set.images %}<img src="{{ '/assets/press/' | append: img | append: '.webp' | relative_url }}" width="{{ set.size[0] }}" height="{{ set.size[1] }}" alt="" loading="lazy">{% endfor %}
         </div>
       </div>
       {% endfor %}
@@ -106,11 +103,11 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     <div class="logos">
       <figure class="logo">
         <div class="logo__art"><span class="wordmark"><img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="">AirScrobble</span></div>
-        <figcaption>Primary<span><a class="dl" href="#">PNG</a><a class="dl" href="#">SVG</a></span></figcaption>
+        <figcaption>Primary</figcaption>
       </figure>
       <figure class="logo">
         <div class="logo__art logo__art--reversed"><span class="wordmark"><img src="{{ '/assets/site/icon-256.webp' | relative_url }}" alt="">AirScrobble</span></div>
-        <figcaption>Reversed<span><a class="dl" href="#">PNG</a><a class="dl" href="#">SVG</a></span></figcaption>
+        <figcaption>Reversed</figcaption>
       </figure>
     </div>
   </section>
