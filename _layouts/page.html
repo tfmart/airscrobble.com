@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="page">
   <h1 class="page__title">{{ page.title }}</h1>
-  {% if page.lede %}<p class="page__lede">{{ page.lede }}</p>{% endif %}
+  {% if page.lede %}<p class="page__lede">{{ page.lede | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
   <div class="prose">
     {{ content }}
   </div>

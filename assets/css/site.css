@@ -350,6 +350,7 @@ h1, h2, h3 {
 .page__title { font-size: clamp(40px, 5.5vw, 56px); font-weight: 800; letter-spacing: -0.03em; }
 .page__lede { margin-top: 12px; font-size: 20px; font-weight: 600; line-height: 1.3; color: var(--ink-2); }
 .page__title + .prose, .page__lede + .prose { margin-top: 48px; }
+.page__lede a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 50%, transparent); text-underline-offset: 3px; transition: text-decoration-color 160ms var(--ease); }
 
 .back { display: inline-block; margin-bottom: 14px; color: var(--coral); font-weight: 700; font-size: 15px; }
 .back::before { content: "‹ "; }
@@ -677,6 +678,7 @@ h1, h2, h3 {
   .paddle:disabled:hover { background: var(--paper-2); }
   .footer__links a:hover { color: var(--ink); }
   .prose a:hover { text-decoration-color: var(--coral); }
+  .page__lede a:hover { text-decoration-color: currentColor; }
   .post-row:hover { background: var(--paper-2); }
   .ghost:hover { background: var(--paper-2); }
   .press__toc a:hover { background: rgba(255, 255, 255, 0.26); }
