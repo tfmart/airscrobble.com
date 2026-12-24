@@ -4,7 +4,7 @@
     <p>Scrobble the music you’re listening to, wherever it’s playing.</p>
     {% include appstore-button.html %}
   </div>
-  <div class="stage" aria-label="AirScrobble on iPad and iPhone, surrounded by the places music plays">
+  <div class="stage" role="img" aria-label="AirScrobble on iPad and iPhone, surrounded by the places music plays">
     <img class="stage__ipad" src="{{ '/assets/site/hero-ipad.webp' | relative_url }}" width="1539" height="1316" alt="AirScrobble on iPad showing a scrobbled song and its history">
     <img class="stage__iphone" src="{{ '/assets/site/hero-iphone.webp' | relative_url }}" width="1000" height="1308" alt="AirScrobble on iPhone with a matched song">
     {% assign objects = "vinyl,stereo,music,tv,siri,disco,dumbbell" | split: "," %}
@@ -22,7 +22,7 @@
       <button type="button" class="paddle" data-dir="1" tabindex="-1"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
     </div>
   </div>
-  <ul class="gallery" data-gallery>
+  <ul class="gallery" data-gallery tabindex="0" aria-label="Ways to scrobble">
     {% for scene in site.data.home.scenes %}
     <li class="scene scene--{{ scene.color }}">
       <div class="scene__copy">

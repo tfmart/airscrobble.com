@@ -70,6 +70,8 @@ h1, h2, h3 {
 }
 
 :focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; border-radius: 6px; }
+.theme-red :focus-visible { outline-color: #fff; }
+.theme-red .prose :focus-visible, .theme-red .sheet :focus-visible { outline-color: var(--coral); }
 ::selection { background: rgba(240, 75, 58, 0.22); }
 
 .skip {
@@ -269,6 +271,7 @@ h1, h2, h3 {
   scrollbar-width: none;
 }
 .gallery::-webkit-scrollbar { display: none; }
+.gallery:focus-visible { outline-offset: -4px; border-radius: 34px; }
 
 .scene {
   flex: 0 0 auto;
