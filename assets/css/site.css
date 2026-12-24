@@ -604,18 +604,13 @@ h1, h2, h3 {
 /* Screenshots */
 .shots + .shots { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--line); }
 .shots h3 { margin-bottom: 8px; font-size: 20px; }
-.shots__set { margin-top: 18px; }
-.shots__name { margin-bottom: 10px; color: var(--ink-2); font-weight: 700; }
 .shots__row { display: flex; gap: 12px; overflow-x: auto; padding: 4px 4px 12px; margin: 0 -4px; scrollbar-width: none; }
 .shots__row::-webkit-scrollbar { display: none; }
-.shots__row img { flex: none; height: 300px; width: auto; border-radius: 16px; background: var(--paper-2); }
-.shots__row--phone-framed img,
-.shots__row--tablet-framed img { background: none; border-radius: 0; filter: drop-shadow(0 10px 14px rgba(20, 18, 16, 0.16)); }
-.shots__row--tablet img,
-.shots__row--tablet-framed img { height: 220px; }
+.shots__row img { flex: none; height: 300px; width: auto; filter: drop-shadow(0 10px 14px rgba(20, 18, 16, 0.16)); }
+.shots__row--tablet img { height: 220px; }
 @media (max-width: 640px) {
   .shots__row img { height: 240px; }
-  .shots__row--tablet img, .shots__row--tablet-framed img { height: 170px; }
+  .shots__row--tablet img { height: 170px; }
 }
 
 /* Icon and images */

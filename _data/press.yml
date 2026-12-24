@@ -17,47 +17,43 @@ links:
 
 screenshots:
   - device: iPhone
-    sets:
-      - name: App Store
-        shape: phone
-        size: [360, 779]
-        images: [appstore-iphone-01, appstore-iphone-02, appstore-iphone-03, appstore-iphone-04]
-      - name: In device
-        shape: phone-framed
-        size: [320, 655]
-        images: [device-iphone-01, device-iphone-02, device-iphone-03, device-iphone-04]
-      - name: Plain
-        shape: phone
-        size: [300, 653]
-        images: [plain-iphone-01, plain-iphone-02, plain-iphone-03, plain-iphone-04]
+    shape: phone
+    images:
+      - { src: shot-iphone-01, size: [291, 600] }
+      - { src: shot-iphone-02, size: [291, 600] }
+      - { src: shot-iphone-03, size: [291, 600] }
+      - { src: shot-iphone-04, size: [291, 600] }
+      - { src: shot-iphone-05, size: [291, 600] }
+      - { src: shot-iphone-06, size: [291, 600] }
+      - { src: shot-iphone-07, size: [291, 600] }
   - device: iPad
-    sets:
-      - name: App Store
-        shape: tablet
-        size: [640, 480]
-        images: [appstore-ipad-01, appstore-ipad-02, appstore-ipad-03]
-      - name: In device
-        shape: tablet-framed
-        size: [640, 456]
-        images: [device-ipad-01, device-ipad-02, device-ipad-03]
-      - name: Plain
-        shape: tablet
-        size: [640, 442]
-        images: [plain-ipad-01, plain-ipad-02, plain-ipad-03]
+    shape: tablet
+    images:
+      - { src: shot-ipad-01, size: [618, 440] }
+      - { src: shot-ipad-02, size: [618, 440] }
+      - { src: shot-ipad-03, size: [618, 440] }
+      - { src: shot-ipad-04, size: [618, 440] }
+  - device: iPhone Duo
+    shape: phone
+    images:
+      - { src: shot-duo-01, size: [430, 600] }
+      - { src: shot-duo-02, size: [837, 600] }
+      - { src: shot-duo-03, size: [430, 600] }
+      - { src: shot-duo-04, size: [837, 600] }
 
 features:
   - title: Hear it anywhere
-    text: Identify songs around you, from a café speaker to a car radio.
-    image: plain-iphone-01
-  - title: Any app, any video
-    text: Recognize music playing on your iPhone, even through AirPods, or in videos from Photos.
-    image: plain-iphone-03
+    text: Identify songs around you, from a café speaker to a car radio, and scrobble them to Last.fm.
+    image: feature-01
+  - title: Continuous Listening
+    text: Lock your iPhone and keep listening. Every song shows up on the Lock Screen as it is scrobbled.
+    image: feature-02
   - title: Whole albums
     text: Match one track and scrobble the record, or find it with Visual Intelligence.
-    image: plain-iphone-04
-  - title: History on all your devices
-    text: Every song you identify is saved, so you can come back and scrobble it later.
-    image: plain-iphone-02
+    image: feature-03
+  - title: Ask Siri
+    text: Say “Add this song to AirScrobble” while music plays in another app, and confirm the song Siri shows.
+    image: feature-04
 
 # Review guide. Feature and control names match the app.
 review:

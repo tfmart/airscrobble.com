@@ -98,14 +98,9 @@ description: Screenshots, icons, logos and review guides for covering AirScrobbl
     {% for group in press.screenshots %}
     <div class="shots">
       <h3>{{ group.device }}</h3>
-      {% for set in group.sets %}
-      <div class="shots__set">
-        <p class="shots__name">{{ set.name }}</p>
-        <div class="shots__row shots__row--{{ set.shape }}">
-          {% for img in set.images %}<img src="{{ '/assets/press/' | append: img | append: '.webp' | relative_url }}" width="{{ set.size[0] }}" height="{{ set.size[1] }}" alt="" loading="lazy">{% endfor %}
-        </div>
+      <div class="shots__row shots__row--{{ group.shape }}">
+        {% for img in group.images %}<img src="{{ '/assets/press/' | append: img.src | append: '.webp' | relative_url }}" width="{{ img.size[0] }}" height="{{ img.size[1] }}" alt="" loading="lazy">{% endfor %}
       </div>
-      {% endfor %}
     </div>
     {% endfor %}
   </section>
