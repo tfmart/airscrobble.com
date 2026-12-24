@@ -4,62 +4,56 @@ title: Privacy Policy
 include_in_header: false
 ---
 
-**Last updated**  
-June 30th 2022
+**Last updated:** December 24, 2026
 
-# Privacy Policy
+AirScrobble is made by Tomás Martins, an independent developer. This policy explains what the app does with your information. In short: AirScrobble has no ads, analytics or tracking, I don't collect your data, and the app only sends information to the services you use it with.
 
-Tomás Martins built the AirScrobble app as a Freemium app. This SERVICE is provided by Tomás Martins at no cost and is intended for use as is.
+## What stays on your device
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Your History of identified songs, your settings, your Block List and metadata filters, and your Last.fm sign-in are stored on your device. They aren't sent to me.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+## Identifying songs
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at AirScrobble unless otherwise defined in this Privacy Policy.
+AirScrobble uses the microphone only while it's identifying songs, including during Continuous Listening. To identify a song, Apple's ShazamKit turns a few seconds of sound into a fingerprint on your device, and only that fingerprint is sent to Apple. AirScrobble never records or keeps audio.
 
-**Information Collection and Use**
+Songs you identify are also added to your Shazam history, unless you turn off Add to Shazam Library in Settings. [Learn how Apple handles Shazam requests](https://www.apple.com/legal/privacy/data/en/music-recognition/).
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## Last.fm
 
-**Log Data**
+When you sign in with Last.fm, AirScrobble sends the songs you scrobble, love or show as Now Playing to Last.fm, with the song's title, artist, album and the time you listened. It also reads information from your Last.fm account for features that need it, like the Last.fm actions in Shortcuts. [Last.fm's privacy policy](https://www.last.fm/legal/privacy) applies to that data.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+## Apple Music catalog
 
-**Cookies**
+AirScrobble looks up songs and albums in the Apple Music catalog to show artwork and album track lists. These requests go to Apple.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+## iCloud Sync
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+If you turn on iCloud Sync, your History is stored in your private iCloud database so it's available on all your devices. Only you can access it. I can't see it.
 
-**Service Providers**
+## Siri, Shortcuts and Visual Intelligence
 
-I may employ third-party companies and individuals due to the following reasons:
+When you use AirScrobble with Siri, Shortcuts or Visual Intelligence, Apple handles your request under [Apple's privacy policy](https://www.apple.com/legal/privacy/). If you ask AirScrobble to scrobble a link someone shared with you, the app opens that link to find the song.
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+## Purchases
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+AirScrobble+ is sold through the App Store. Apple handles the payment. The app only checks whether your purchase is active. I never see your payment details or your Apple Account.
 
-**Security**
+## Contacting support
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+When you write to support, I receive your email address and your message, and use them only to reply. Emails sent from Contact Support in the app include a diagnostics report with your device model, iOS and app versions, the app's settings and recent app logs, to help me find the problem. You can see the report in the email before you send it, and remove it if you prefer.
 
-**Links to Other Sites**
+## This website
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+airscrobble.com doesn't use cookies or analytics. It's hosted on GitHub Pages and loads a font from Google Fonts, so, as with any website, those services receive your IP address when you visit.
 
-**Children’s Privacy**
+## Children
 
-I do not knowingly collect personally identifiable information from children. I encourage all children to never submit any personally identifiable information through the Application and/or Services. I encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to us through the Application and/or Services, please contact us. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
+AirScrobble isn't directed at children, and I don't knowingly collect information from anyone.
 
-**Changes to This Privacy Policy**
+## Changes to this policy
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+If this policy changes, I'll update this page and the date at the top.
 
-This policy is effective as of 2022-06-30
+## Contact
 
-**Contact Us**
-
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at support@airscrobble.com
+If you have any questions about this policy, write to [support@airscrobble.com](mailto:support@airscrobble.com).
