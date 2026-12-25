@@ -26,21 +26,26 @@ screenshots:
       - { src: shot-iphone-05, size: [291, 600] }
       - { src: shot-iphone-06, size: [291, 600] }
       - { src: shot-iphone-07, size: [291, 600] }
-  - device: iPad
-    shape: tablet
-    images:
-      - { src: shot-ipad-01, size: [618, 440] }
-      - { src: shot-ipad-02, size: [618, 440] }
-      - { src: shot-ipad-03, size: [618, 440] }
-      - { src: shot-ipad-04, size: [618, 440] }
   - device: iPhone Duo
     shape: phone
     images:
       - { src: shot-duo-01, size: [430, 600] }
       - { src: shot-duo-02, size: [837, 600] }
-      - { src: shot-duo-03, size: [430, 600] }
-      - { src: shot-duo-04, size: [837, 600] }
-
+      - { src: shot-duo-03, size: [837, 600] }
+      - { src: shot-duo-04, size: [430, 600] }
+      - { src: shot-duo-05, size: [837, 600] }
+      - { src: shot-duo-06, size: [837, 600] }
+      - { src: shot-duo-07, size: [430, 600] }
+  - device: iPad
+    shape: tablet
+    images:
+      - { src: shot-ipad-01, size: [843, 600] }
+      - { src: shot-ipad-02, size: [843, 600] }
+      - { src: shot-ipad-03, size: [843, 600] }
+      - { src: shot-ipad-04, size: [843, 600] }
+      - { src: shot-ipad-05, size: [843, 600] }
+      - { src: shot-ipad-06, size: [843, 600] }
+      - { src: shot-ipad-07, size: [843, 600] }
 features:
   - title: Hear it anywhere
     text: Identify songs around you, from a café speaker to a car radio, and scrobble them to Last.fm.
