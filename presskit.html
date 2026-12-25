@@ -94,7 +94,10 @@ description: Screenshots, app icons and a review guide for covering AirScrobble.
   </section>
 
   <section class="sheet" id="screenshots">
-    <h2>Screenshots</h2>
+    <div class="shots__head">
+      <h2>Screenshots</h2>
+      <a class="appstore" href="{{ press.kit | relative_url }}" download>Download everything ({{ press.kit_size }})</a>
+    </div>
     {% for group in press.screenshots %}
     <div class="shots">
       <h3>{{ group.device }}</h3>
