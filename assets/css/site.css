@@ -573,7 +573,8 @@ h1, h2, h3 {
 .sheet {
   --ink: #141210; --ink-2: #6e6862; --ink-3: #a29b94; --paper-2: #f5f2ef; --line: rgba(20, 18, 16, 0.08);
   margin-top: 20px;
-  padding: clamp(24px, 4vw, 44px);
+  --sheet-pad: clamp(24px, 4vw, 44px);
+  padding: var(--sheet-pad);
   border-radius: 32px;
   background: #fff;
   color: var(--ink);
@@ -606,7 +607,7 @@ h1, h2, h3 {
 .shots__head h2 { margin-bottom: 0; }
 .shots + .shots { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--line); }
 .shots h3 { margin-bottom: 8px; font-size: 20px; }
-.shots__row { display: flex; gap: 12px; overflow-x: auto; padding: 4px 4px 12px; margin: 0 -4px; scrollbar-width: none; }
+.shots__row { display: flex; gap: 12px; overflow-x: auto; padding: 4px var(--sheet-pad) 12px; margin: 0 calc(-1 * var(--sheet-pad)); scroll-padding-inline: var(--sheet-pad); scrollbar-width: none; }
 .shots__row::-webkit-scrollbar { display: none; }
 .shots__row img { flex: none; height: 300px; width: auto; }
 @media (max-width: 640px) {
