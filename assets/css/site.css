@@ -674,7 +674,7 @@ h1, h2, h3 {
 .theme-red .press .page__lede { margin-left: 0; margin-right: 0; }
 .guide__story { margin-bottom: 28px; font-size: 17px; }
 .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 36px; }
-.feature img { width: 100%; border-radius: 18px; background: var(--paper-2); }
+.feature img { width: 100%; height: auto; }
 .feature figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 12px; color: var(--ink-2); font-size: 15px; line-height: 1.4; }
 .feature strong { color: var(--ink); font-size: 16px; }
 @media (max-width: 760px) { .features { grid-template-columns: 1fr 1fr; } }
